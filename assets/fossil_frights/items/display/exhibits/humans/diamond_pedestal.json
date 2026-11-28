@@ -8,7 +8,7 @@
       },
       {
         "type": "minecraft:model",
-        "model": "minecraft:item/diamond",
+        "model": "fossil_frights:display/exhibits/humans/diamond",
         "transformation": {
           "translation": [
             0.45,

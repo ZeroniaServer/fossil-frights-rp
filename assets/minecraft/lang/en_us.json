@@ -2450,5 +2450,7 @@
   "ff.lootbook.loot.mammoth_tusk.description": "2nd Floor Ice Age.",
   "ff.lootbook.loot.claw.name": "Claw",
   "ff.lootbook.loot.claw.description": "Basement.",
-  "ff.lootbook.loot.ice_sculpture.description": "Ruins, Snow Castle. Requires a strong push"
+  "ff.lootbook.loot.ice_sculpture.description": "Ruins, Snow Castle. Requires a strong push",
+  "ff.actionbar.scissors.unsafe_to_run": "It's unsafe to run with scissors",
+  "ff.actionbar.scissors.unsafe_to_zoom": "It's unsafe to zoom with scissors"
 }

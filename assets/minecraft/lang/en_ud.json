@@ -830,13 +830,8 @@
   "ff.talking_skull.prompt": "˙ɐʎ ʍoɥs ꞁꞁ,I puɐ %2$s ǝɯ ǝʌᴉ⅁ ¿snᵷɐɥdoɔɹɐs ʎɯ ɟo ɹǝʍod ǝɥʇ ǝǝs oʇ ʇuɐʍ no⅄ <%1$s>",
   "ff.talking_skull.activate": "(: uᴉ doH <%1$s>",
   "ff.sculkadillo": "oꞁꞁᴉpɐʞꞁnɔS",
-<<<<<<< HEAD
-  "ff.sculkadillo.thanks": "ʎǝꞁꞁnd ǝɥʇ ǝpᴉɹ oʇ %3$s ǝʌɐɥ noʎ 'ʎɹɹnɥ ʍoN  '%2$s ǝɥʇ ɹoɟ sʞuɐɥ⟘ <%1$s>",
-  "ff.sculkadillo.ride": "ʎǝꞁꞁnd ǝɥʇ ǝpᴉɹ oʇ %2$s ǝʌɐɥ noʎ 'ʇɟᴉꞁ ɐ noʎ ǝʌᴉᵷ ꞁꞁ,I ǝuᴉℲ <%1$s>",
-=======
   "ff.sculkadillo.thanks": "˙ʎǝꞁꞁnd ǝɥʇ ǝpᴉɹ oʇ %3$s ǝʌɐɥ noʎ 'ʎɹɹnɥ ʍoN ¡%2$s ǝɥʇ ɹoɟ sʞuɐɥ⟘ <%1$s>",
   "ff.sculkadillo.ride": "˙ʎǝꞁꞁnd ǝɥʇ ǝpᴉɹ oʇ %2$s ǝʌɐɥ noʎ ˙ʇɟᴉꞁ ɐ noʎ ǝʌᴉᵷ ꞁꞁ,I 'ǝuᴉℲ <%1$s>",
->>>>>>> main
   "ff.sculkadillo.broke": "˙dn ʎɐʍ uʍo ɹnoʎ ɹnoʞɹɐd oʇ ǝʌɐɥ ɐuuoᵷ ǝɹ,noʎ '%2$s ǝɯ ǝʌᴉᵷ ʇ,uɐɔ noʎ ɟᴉ 'ꞁɐd ʎǝH <%1$s>",
   "ff.crab": "qɐɹƆ",
   "ff.crab.prompt": "¡ʎɐʍɐ ʇɥᵷᴉɹ ʇǝsǝɹ ʇᴉ ǝʌɐɥ pꞁnoɥs 'noʎ ɹoɟ ʎǝʞ ʇɐɥʇ ɥsᴉꞁod uɐɔ I %2$s ǝʌɐɥ noʎ ɟI <%1$s>",

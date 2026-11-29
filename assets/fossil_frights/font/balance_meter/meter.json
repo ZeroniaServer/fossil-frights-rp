@@ -1,0 +1,33 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        " ": 4
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/balance_meter/meter.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ue800",
+        "\ue801",
+        "\ue802",
+        "\ue803",
+        "\ue804",
+        "\ue805",
+        "\ue806",
+        "\ue807",
+        "\ue808",
+        "\ue809",
+        "\ue80a",
+        "\ue80b",
+        "\ue80c",
+        "\ue80d",
+        "\ue80e"
+      ]
+    }
+  ]
+}

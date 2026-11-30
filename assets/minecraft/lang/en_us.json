@@ -503,6 +503,7 @@
   "ff.item.ice_cannon_remote.description.on_impact": "On projectile impact:",
   "ff.item.ice_cannon_remote.description.on_impact.freezes_thieves": "Thieves are frozen in ice for 2 seconds",
   "ff.item.ice_cannon_remote.description.on_impact.extinguishes_guards": "Guards are extinguished",
+  "ff.item.ice_cannon_remote.description.on_impact.lava_hazard_warning": "Cannot freeze during lava hazards",
   "ff.item.loot_book": "Loot Book",
   "ff.item.hazard_cookie": "Hazard Cookie",
   "ff.item.hazard_cookie.description": "%s to cause a random hazard for help with thieving",

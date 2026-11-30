@@ -2023,6 +2023,7 @@
   "ff.join.random_team_beam": "Random Team Beam",
   "ff.join.random_team": "JOIN RANDOM TEAM",
 
+  "ff.balance.chat.hover": "Click here to print balance meter in your chat",
   "ff.messages.gamemode_switched": "%1$s switched to %2$s game mode.",
 
   "ff.gamemode.fossil_frights": "Fossil Frights",

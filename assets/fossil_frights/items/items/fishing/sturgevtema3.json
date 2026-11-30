@@ -24,12 +24,12 @@
       ],
       "fallback": {
         "type": "minecraft:model",
-        "model": "fossil_frights:items/fishing/sturgevetma3"
+        "model": "fossil_frights:items/fishing/sturgevtema3"
       }
     },
     "on_false": {
       "type": "minecraft:model",
-      "model": "fossil_frights:items/fishing/sturgevetma3"
+      "model": "fossil_frights:items/fishing/sturgevtema3"
     }
   }
 }

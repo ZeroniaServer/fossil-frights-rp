@@ -508,6 +508,7 @@
   "ff.item.hazard_cookie": "Hazard Cookie",
   "ff.item.hazard_cookie.description": "%s to cause a random hazard for help with thieving",
   "ff.item.hazard_cookie.description.eat": "Eat",
+  "ff.item.broken_camera_remote": "Broken Camera Remote",
   "ff.item.camera_remote": "Camera Remote",
   "ff.item.camera_remote.description.use": "%s to view security cameras",
   "ff.item.camera_remote.description.lights_warning": "Cameras lose power when the lights go out",

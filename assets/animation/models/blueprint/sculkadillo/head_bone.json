@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "animation:blueprint/sculkadillo/sculkadillo",
-		"1": "fossil_frights:display/frightmas/frightmas_hat",
+		"1": "animation:blueprint/sculkadillo/frightmas_hat",
 		"particle": "item/pufferfish"
 	},
 	"elements": [

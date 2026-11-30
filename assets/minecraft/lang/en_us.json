@@ -549,6 +549,7 @@
   "ff.item.ice_cannon_remote.description.on_impact.lava_hazard_warning": "Cannot freeze during Snowstorm or Avalanche hallucinations",
   "ff.item.loot_book": "Loot Book",
   "ff.item.loot_book.description": "%s to browse museum loot",
+  "ff.item.broken_camera_remote": "Broken Camera Remote",
   "ff.item.camera_remote": "Camera Remote",
   "ff.item.camera_remote.description.use": "%s to view security cameras",
   "ff.item.camera_remote.description.lights_warning": "Cameras lose power during the Darkness hallucination",

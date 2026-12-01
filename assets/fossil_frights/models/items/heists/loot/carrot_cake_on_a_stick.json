@@ -1,0 +1,252 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+    "gui_light": "front",
+	"textures": {
+		"0": "fossil_frights:items/heists/loot/carrot_cake",
+		"1": "fossil_frights:items/heists/loot/carrot_cake_on_a_stick",
+		"particle": "fossil_frights:items/heists/loot/carrot_cake"
+	},
+	"elements": [
+		{
+			"from": [9.25, 0, 2.75],
+			"to": [19.75, 6, 13.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [9.25, 0, 2.75]},
+			"faces": {
+				"north": {"uv": [7, 0, 14, 4], "texture": "#0"},
+				"east": {"uv": [7, 0, 14, 4], "texture": "#0"},
+				"south": {"uv": [7, 0, 14, 4], "texture": "#0"},
+				"west": {"uv": [7, 0, 14, 4], "texture": "#0"},
+				"up": {"uv": [7, 7, 0, 0], "texture": "#0"},
+				"down": {"uv": [7, 7, 0, 14], "texture": "#0"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [13, 11, 7.5],
+			"to": [15, 15, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [15, 1, 13, 5], "texture": "#1"},
+				"east": {"uv": [14, 1, 15, 5], "texture": "#1"},
+				"south": {"uv": [13, 1, 15, 5], "texture": "#1"},
+				"west": {"uv": [13, 1, 14, 5], "texture": "#1"},
+				"up": {"uv": [13, 1, 15, 2], "texture": "#1"},
+				"down": {"uv": [13, 4, 15, 5], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [12, 10, 7.5],
+			"to": [13, 14, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [13, 2, 12, 6], "texture": "#1"},
+				"east": {"uv": [12, 2, 13, 6], "texture": "#1"},
+				"south": {"uv": [12, 2, 13, 6], "texture": "#1"},
+				"west": {"uv": [12, 2, 13, 6], "texture": "#1"},
+				"up": {"uv": [12, 2, 13, 3], "texture": "#1"},
+				"down": {"uv": [12, 5, 13, 6], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [11, 9, 7.5],
+			"to": [12, 13, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [12, 3, 11, 7], "texture": "#1"},
+				"east": {"uv": [11, 3, 12, 7], "texture": "#1"},
+				"south": {"uv": [11, 3, 12, 7], "texture": "#1"},
+				"west": {"uv": [11, 3, 12, 7], "texture": "#1"},
+				"up": {"uv": [11, 3, 12, 4], "texture": "#1"},
+				"down": {"uv": [11, 6, 12, 7], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [10, 8, 7.5],
+			"to": [11, 12, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [11, 4, 10, 8], "texture": "#1"},
+				"east": {"uv": [10, 4, 11, 8], "texture": "#1"},
+				"south": {"uv": [10, 4, 11, 8], "texture": "#1"},
+				"west": {"uv": [10, 4, 11, 8], "texture": "#1"},
+				"up": {"uv": [10, 4, 11, 5], "texture": "#1"},
+				"down": {"uv": [10, 7, 11, 8], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [9, 7, 7.5],
+			"to": [10, 11, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [10, 5, 9, 9], "texture": "#1"},
+				"east": {"uv": [9, 5, 10, 9], "texture": "#1"},
+				"south": {"uv": [9, 5, 10, 9], "texture": "#1"},
+				"west": {"uv": [9, 5, 10, 9], "texture": "#1"},
+				"up": {"uv": [9, 5, 10, 6], "texture": "#1"},
+				"down": {"uv": [9, 8, 10, 9], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [14, 5, 7.5],
+			"to": [15, 11, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [15, 5, 14, 11], "texture": "#1"},
+				"east": {"uv": [14, 5, 15, 11], "texture": "#1"},
+				"south": {"uv": [14, 5, 15, 11], "texture": "#1"},
+				"west": {"uv": [14, 5, 15, 11], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [8, 6, 7.5],
+			"to": [9, 10, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [9, 6, 8, 10], "texture": "#1"},
+				"east": {"uv": [8, 6, 9, 10], "texture": "#1"},
+				"south": {"uv": [8, 6, 9, 10], "texture": "#1"},
+				"west": {"uv": [8, 6, 9, 10], "texture": "#1"},
+				"up": {"uv": [8, 6, 9, 7], "texture": "#1"},
+				"down": {"uv": [8, 9, 9, 10], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [7, 2, 7.5],
+			"to": [8, 9, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [8, 7, 7, 14], "texture": "#1"},
+				"east": {"uv": [7, 7, 8, 14], "texture": "#1"},
+				"south": {"uv": [7, 7, 8, 14], "texture": "#1"},
+				"west": {"uv": [7, 7, 8, 14], "texture": "#1"},
+				"up": {"uv": [7, 7, 8, 8], "texture": "#1"},
+				"down": {"uv": [7, 13, 8, 14], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [6, 2, 7.5],
+			"to": [7, 8, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [7, 8, 6, 14], "texture": "#1"},
+				"south": {"uv": [6, 8, 7, 14], "texture": "#1"},
+				"west": {"uv": [6, 8, 7, 14], "texture": "#1"},
+				"up": {"uv": [6, 8, 7, 9], "texture": "#1"},
+				"down": {"uv": [6, 13, 7, 14], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [5, 3, 7.5],
+			"to": [6, 7, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [6, 9, 5, 13], "texture": "#1"},
+				"south": {"uv": [5, 9, 6, 13], "texture": "#1"},
+				"west": {"uv": [5, 9, 6, 13], "texture": "#1"},
+				"up": {"uv": [5, 9, 6, 10], "texture": "#1"},
+				"down": {"uv": [5, 12, 6, 13], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [4, 2, 7.5],
+			"to": [5, 5, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [5, 11, 4, 14], "texture": "#1"},
+				"east": {"uv": [4, 11, 5, 14], "texture": "#1"},
+				"south": {"uv": [4, 11, 5, 14], "texture": "#1"},
+				"west": {"uv": [4, 11, 5, 14], "texture": "#1"},
+				"up": {"uv": [4, 11, 5, 12], "texture": "#1"},
+				"down": {"uv": [4, 13, 5, 14], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [8, 3, 7.5],
+			"to": [9, 5, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [9, 11, 8, 13], "texture": "#1"},
+				"east": {"uv": [8, 11, 9, 13], "texture": "#1"},
+				"south": {"uv": [8, 11, 9, 13], "texture": "#1"},
+				"up": {"uv": [8, 11, 9, 12], "texture": "#1"},
+				"down": {"uv": [8, 12, 9, 13], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [3, 1, 7.5],
+			"to": [4, 4, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [4, 12, 3, 15], "texture": "#1"},
+				"east": {"uv": [3, 12, 4, 15], "texture": "#1"},
+				"south": {"uv": [3, 12, 4, 15], "texture": "#1"},
+				"west": {"uv": [3, 12, 4, 15], "texture": "#1"},
+				"up": {"uv": [3, 12, 4, 13], "texture": "#1"},
+				"down": {"uv": [3, 14, 4, 15], "texture": "#1"}
+			}
+		},
+		{
+			"name": "carrot_cake_on_a_stick",
+			"from": [2, 1, 7.5],
+			"to": [3, 3, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
+			"faces": {
+				"north": {"uv": [3, 13, 2, 15], "texture": "#1"},
+				"south": {"uv": [2, 13, 3, 15], "texture": "#1"},
+				"west": {"uv": [2, 13, 3, 15], "texture": "#1"},
+				"up": {"uv": [2, 13, 3, 14], "texture": "#1"},
+				"down": {"uv": [2, 14, 3, 15], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, 90, 55],
+			"translation": [0, 4, 2.5],
+			"scale": [0.85, 0.85, 0.85]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, -90, -55],
+			"translation": [0, 4, 2.5],
+			"scale": [0.85, 0.85, 0.85]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 90, 25],
+			"translation": [0, 1.6, 0.8],
+			"scale": [0.68, 0.68, 0.68]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -90, -25],
+			"translation": [0, 1.6, 0.8],
+			"scale": [0.68, 0.68, 0.68]
+		},
+		"gui": {
+			"translation": [-2.58, 0.25, 0],
+			"scale": [0.90141, 0.90141, 0.90141]
+		}
+	},
+	"groups": [
+		0,
+		{
+			"name": "carrot_cake_on_a_stick",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+		}
+	]
+}

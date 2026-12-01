@@ -19,24 +19,12 @@
       ],
       "fallback": {
         "type": "minecraft:model",
-        "model": "minecraft:item/leather_boots",
-        "tints": [
-          {
-            "type": "minecraft:constant",
-            "value": -6265536
-          }
-        ]
+        "model": "minecraft:item/saddle"
       }
     },
     "on_false": {
       "type": "minecraft:model",
-      "model": "minecraft:item/leather_boots",
-      "tints": [
-        {
-          "type": "minecraft:constant",
-          "value": -6265536
-        }
-      ]
+      "model": "minecraft:item/saddle"
     }
   }
 }

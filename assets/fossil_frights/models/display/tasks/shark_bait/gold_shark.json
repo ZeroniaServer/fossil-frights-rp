@@ -4,6 +4,7 @@
 	"texture_size": [128, 128],
 	"textures": {
 		"0": "fossil_frights:display/tasks/shark_bait/gold_shark",
+		"1": "fossil_frights:display/frightmas/frightmas_hat",
 		"particle": "fossil_frights:display/tasks/shark_bait/gold_shark"
 	},
 	"elements": [
@@ -121,6 +122,56 @@
 				"up": {"uv": [9.75, 7.75, 9.125, 6.875], "texture": "#0"},
 				"down": {"uv": [10.375, 6.875, 9.75, 7.75], "texture": "#0"}
 			}
+		},
+		{
+			"from": [5.30831, 4.25, -3.63014],
+			"to": [10.30831, 5.75, 1.36986],
+			"rotation": {"angle": 15, "axis": "y", "origin": [7.6, 3.525, -1.25]},
+			"faces": {
+				"north": {"uv": [5, 2.5, 7.5, 3.25], "texture": "#1"},
+				"east": {"uv": [2.5, 2.5, 5, 3.25], "texture": "#1"},
+				"south": {"uv": [0, 2.5, 2.5, 3.25], "texture": "#1"},
+				"west": {"uv": [7.5, 2.5, 10, 3.25], "texture": "#1"},
+				"up": {"uv": [5, 2.5, 2.5, 0], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [7.5, 0, 5, 2.5], "rotation": 270, "texture": "#1"}
+			}
+		},
+		{
+			"from": [6.18631, 4.83244, -3.50362],
+			"to": [10.56131, 6.33244, 0.99638],
+			"rotation": {"x": 5.03037, "y": 16.23771, "z": 13.64475, "origin": [7.6, 3.525, -1.25]},
+			"faces": {
+				"north": {"uv": [4.25, 5.25, 6.25, 6], "texture": "#1"},
+				"east": {"uv": [2, 5.25, 4.25, 6], "texture": "#1"},
+				"south": {"uv": [0, 5.25, 2, 6], "texture": "#1"},
+				"west": {"uv": [6.25, 5.25, 8.5, 6], "texture": "#1"},
+				"up": {"uv": [4.25, 5.25, 2, 3.25], "rotation": 90, "texture": "#1"}
+			}
+		},
+		{
+			"from": [5.92672, 5.90851, -2.69262],
+			"to": [9.30172, 7.40851, 0.30738],
+			"rotation": {"x": 15.27087, "y": 18.343, "z": 15.59321, "origin": [7.6, 3.525, -1.25]},
+			"faces": {
+				"north": {"uv": [3, 7.5, 4.5, 8.25], "texture": "#1"},
+				"east": {"uv": [1.5, 7.5, 3, 8.25], "texture": "#1"},
+				"south": {"uv": [0, 7.5, 1.5, 8.25], "texture": "#1"},
+				"west": {"uv": [4.5, 7.5, 6, 8.25], "texture": "#1"},
+				"up": {"uv": [3, 7.5, 1.5, 6], "rotation": 90, "texture": "#1"}
+			}
+		},
+		{
+			"from": [4.09519, 3.15003, -1.41589],
+			"to": [5.97019, 5.15003, 0.58411],
+			"rotation": {"x": 5.1548, "y": 26.84419, "z": -16.51157, "origin": [7.6, 3.525, -1.25]},
+			"faces": {
+				"north": {"uv": [7.75, 6.75, 8.5, 7.75], "texture": "#1"},
+				"east": {"uv": [6.75, 6.75, 7.75, 7.75], "texture": "#1"},
+				"south": {"uv": [6, 6.75, 6.75, 7.75], "texture": "#1"},
+				"west": {"uv": [8.5, 6.75, 9.5, 7.75], "texture": "#1"},
+				"up": {"uv": [7.75, 6.75, 6.75, 6], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [8.75, 6, 7.75, 6.75], "rotation": 270, "texture": "#1"}
+			}
 		}
 	],
 	"display": {
@@ -236,6 +287,13 @@
 					]
 				}
 			]
+		},
+		{
+			"name": "frightmas_hat",
+			"origin": [8, 0, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [10, 11, 12, 13]
 		}
 	]
 }

@@ -149,7 +149,7 @@
 			"translation": [0, -5.75, 0]
 		},
 		"firstperson_lefthand": {
-			"rotation": [60, -180, -180],
+			"rotation": [85, 0, -180],
 			"translation": [0, -5.75, 0]
 		},
 		"ground": {

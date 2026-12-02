@@ -426,8 +426,9 @@
 			"scale": [0.78, 0.78, 0.78]
 		},
 		"firstperson_lefthand": {
-			"rotation": [60, -180, -180],
-			"translation": [2.75, -4.75, 0]
+			"rotation": [117, 0, -180],
+			"translation": [0, -5.75, 0],
+			"scale": [0.78, 0.78, 0.78]
 		},
 		"ground": {
 			"translation": [0, 5.25, 1.25],

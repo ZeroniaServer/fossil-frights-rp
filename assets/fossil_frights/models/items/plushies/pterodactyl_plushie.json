@@ -271,8 +271,8 @@
 			"translation": [0, -1.75, 0]
 		},
 		"firstperson_lefthand": {
-			"rotation": [163, -180, -180],
-			"translation": [1, -1, 0]
+			"rotation": [133, 0, -180],
+			"translation": [0, -1.75, 0]
 		},
 		"ground": {
 			"translation": [0, 5.25, -1.25],

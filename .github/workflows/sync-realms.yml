@@ -31,7 +31,7 @@ jobs:
           set -euo pipefail
           if [ "$SOURCE_BRANCH" = main ]; then
             target=realms
-          else
+          elif [ "$SOURCE_BRANCH" = frightmas2026 ]; then
             target=frightmas2026-realms
           fi
           git fetch origin "$SOURCE_BRANCH" "$target"

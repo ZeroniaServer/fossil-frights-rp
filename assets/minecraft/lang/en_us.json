@@ -890,7 +890,7 @@
 
   "ff.crab": "Crab",
   "ff.barytender.name": "Capybartender",
-  "ff.barytender.prompt": "<%1$s> Care for a cold glass of nog? %2$s for one! I guess you have a key for it too though...",
+  "ff.barytender.prompt": "<%1$s> Cant wait your next glass of nog? I can get you one right now for %2$s!",
   "ff.barytender.success_0": "<%1$s> Merry Frightmas! Enjoy your nog",
   "ff.barytender.success_1": "<%1$s> Another? Of course, here you go!",
   "ff.barytender.success_2": "<%1$s> You must be thirsty...",

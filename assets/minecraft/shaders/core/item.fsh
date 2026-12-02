@@ -45,7 +45,7 @@ vec4 calculateFinalColor(vec4 color) {
 
     // CUSTOM CODE
     float alpha = textureLod(Sampler0, texCoord0, 0.0).a * 255.0;
-    if (!check_alpha(alpha, 250.0)) {
+    if (!check_alpha(alpha, 250.0) && !check_alpha(alpha, 247.0)) {
         color *= lightMapColor;
     }
     // END CUSTOM CODE
@@ -77,11 +77,12 @@ void main() {
 
     // CUSTOM CODE
     float alpha = textureLod(Sampler0, texCoord0, 0.0).a * 255.0;
-    if (!check_alpha(alpha, 250.0)) {
+    if (!check_alpha(alpha, 250.0) && !check_alpha(alpha, 247.0)) {
         color *= vertexColor;
     } else {
         color *= diffuseColor;
-        color.a = 1.0;
+        if (check_alpha(alpha, 250.0))
+            color.a = 1.0;
     }
     color *= ColorModulator;
     // END CUSTOM CODE

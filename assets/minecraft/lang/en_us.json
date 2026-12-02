@@ -900,6 +900,7 @@
   "ff.barytender.success_6": "<%1$s> ... fine, your money is too tempting! Have another!",
   "ff.barytender.success_7": "<%1$s> ... MORE?! Really?!",
   
+  "ff.actionbar.meganog_unavailable": "Free Dinonog is still refreshing",
   "ff.barytender.inventory_full": "Make room in your inventory for Dinonog",
   "ff.crab.prompt": "<%1$s> If you have %2$s I can polish that key for you, should have it reset right away!",
   "ff.crab.success": "<%1$s> Thanks for the %2$s! Here's your polished key.",

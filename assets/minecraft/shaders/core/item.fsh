@@ -84,13 +84,13 @@ void main() {
     // CUSTOM CODE -- FOG
     int x = int(gl_FragCoord.x);
     int y = int(gl_FragCoord.y);
-    if (y == 0 && (x == ScreenSize.x/2 || x == ScreenSize.x/2 + 1))
+    if (y == 0 && (x == (int(ScreenSize.x)/2) || x == (int(ScreenSize.x)/2) + 1))
     {
         #ifndef OIT_ALPHA_ONLY
         if (markerType == 2)
         {
             float ProjMatY = ProjMat[1][1];
-            if (x == ScreenSize.x/2) {
+            if (x == (int(ScreenSize.x)/2)) {
                 fragColor = vec4(encodeFloat(ProjMatY).rgb, 1);
             } else {
                 fragColor = vec4(encodeFloat(ProjMatY).a, 0, 0, 1);

@@ -20,7 +20,7 @@ void main() {
     fragColor = texture(InSampler, texCoord);
     int x = int(gl_FragCoord.x);
     int y = int(gl_FragCoord.y);
-    if (y == 0 && (x == ScreenSize.x/2 || x == ScreenSize.x/2 + 1)) {
+    if (y == 0 && (x == (int(ScreenSize.x)/2) || x == (int(ScreenSize.x)/2) + 1)) {
         fragColor = texture(MainSampler, texCoord);
     }
     ivec2 iCoord = ivec2(gl_FragCoord.xy);

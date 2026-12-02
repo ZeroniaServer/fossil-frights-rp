@@ -37,8 +37,8 @@ void main() {
     }
 
     // Sample Inputs
-    vec3 data1 = texelFetch(FogDataSampler, ivec2(ScreenSize.x/2, 0), 0).rgb;
-    vec3 data2 = texelFetch(FogDataSampler, ivec2(ScreenSize.x/2+1, 1), 0).rgb;
+    vec3 data1 = texelFetch(FogDataSampler, ivec2((int(ScreenSize.x)/2), 0), 0).rgb;
+    vec3 data2 = texelFetch(FogDataSampler, ivec2((int(ScreenSize.x)/2)+1, 1), 0).rgb;
     float ProjMatY = decodeColor(vec4(data1.rgb, data2.r));
     
     // Mix depth

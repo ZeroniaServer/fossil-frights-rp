@@ -83,7 +83,7 @@ void main() {
     // CUSTOM CODE -- FOG
     int x = int(gl_FragCoord.x);
     int y = int(gl_FragCoord.y);
-    if (y == 0 && (x == ScreenSize.x/2 || x == ScreenSize.x/2 + 1)) discard;
+    if (y == 0 && (x == (int(ScreenSize.x)/2) || x == (int(ScreenSize.x)/2) + 1)) discard;
     // END CUSTOM CODE
     
     vec4 color = texture(Sampler0, texCoord0);

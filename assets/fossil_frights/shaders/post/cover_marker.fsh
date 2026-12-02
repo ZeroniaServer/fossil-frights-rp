@@ -19,10 +19,10 @@ void main() {
     int x = int(gl_FragCoord.x);
     int y = int(gl_FragCoord.y);
     if (y == 0) {
-        if (x == ScreenSize.x/2) {
-            fragColor = texelFetch(InSampler, ivec2(ScreenSize.x/2-1, 0), 0);
-        } else if (x == ScreenSize.x/2+1) {
-            fragColor = texelFetch(InSampler, ivec2(ScreenSize.x/2+2, 0), 0);
+        if (x == (int(ScreenSize.x)/2)) {
+            fragColor = texelFetch(InSampler, ivec2((int(ScreenSize.x)/2)-1, 0), 0);
+        } else if (x == (int(ScreenSize.x)/2)+1) {
+            fragColor = texelFetch(InSampler, ivec2((int(ScreenSize.x)/2)+2, 0), 0);
         }
     }
 }

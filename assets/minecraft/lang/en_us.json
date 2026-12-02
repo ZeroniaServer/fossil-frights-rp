@@ -902,7 +902,7 @@
   
   "ff.actionbar.meganog_guards_nearby": "Not collectible with guards nearby",
   "ff.barytender.meganog_guards_nearby": "<%1$s> Too many guards around right now, if you slip me a %2$s Dinocoin I could get you some evilnog however.",
-  "ff.actionbar.meganog_unavailable": "Free Dinonog is still refreshing",
+  "ff.actionbar.meganog_unavailable": "Free %s is still refreshing",
   "ff.barytender.inventory_full": "Make room in your inventory for Dinonog",
   "ff.crab.prompt": "<%1$s> If you have %2$s I can polish that key for you, should have it reset right away!",
   "ff.crab.success": "<%1$s> Thanks for the %2$s! Here's your polished key.",

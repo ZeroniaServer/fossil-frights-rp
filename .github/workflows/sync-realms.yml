@@ -1,0 +1,42 @@
+name: Sync Realms branches
+
+on:
+  push:
+    branches:
+      - main
+      - frightmas2026
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-realms-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref_name == 'main' || github.ref_name == 'frightmas2026'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Merge into Realms branch
+        env:
+          SOURCE_BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          if [ "$SOURCE_BRANCH" = main ]; then
+            target=realms
+          elif [ "$SOURCE_BRANCH" = frightmas2026 ]; then
+            target=frightmas2026-realms
+          fi
+          git fetch origin "$SOURCE_BRANCH" "$target"
+          git switch --create "$target" "origin/$target"
+          git config user.name 'Fossil Frights'
+          git config user.email 'fossil-frights@users.noreply.github.com'
+          git merge --no-edit "origin/$SOURCE_BRANCH"
+          git push origin "HEAD:refs/heads/$target"

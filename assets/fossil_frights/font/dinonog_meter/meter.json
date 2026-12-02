@@ -279,6 +279,279 @@
       "ascent": 9,
       "height": 9,
       "chars": ["\uE727"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/40.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE728"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/41.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE729"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/42.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE72A"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/43.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE72B"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/44.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE72C"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/45.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE72D"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/46.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE72E"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/47.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE72F"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/48.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE730"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/49.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE731"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/50.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE732"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/51.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE733"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/52.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE734"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/53.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE735"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/54.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE736"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/55.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE737"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/56.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE738"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/57.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE739"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/58.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE73A"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/59.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE73B"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/60.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE73C"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/61.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE73D"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/62.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE73E"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/63.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE73F"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/64.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE740"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/65.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE741"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/66.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE742"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/67.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE743"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/68.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE744"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/69.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE745"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/70.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE746"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/71.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE747"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/72.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE748"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/73.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE749"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/74.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE74A"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/75.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE74B"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/76.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE74C"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/77.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE74D"]
+    },
+    {
+      "type": "bitmap",
+      "file": "fossil_frights:font/dinonog_meter/78.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": ["\uE74E"]
     }
   ]
 }

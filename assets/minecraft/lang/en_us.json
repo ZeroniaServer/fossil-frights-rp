@@ -220,6 +220,7 @@
   "subtitles.fossil_frights.task.scribble": "Scribbling",
   "subtitles.fossil_frights.task.toilet_clog": "Toilet flushes",
   "subtitles.fossil_frights.task.kiss_t_rex": "Kiss",
+  "subtitles.fossil_frights.task.hohoho": "Santasaurus laughs merrily",
   "subtitles.fossil_frights.ff_night_shift": "Game music",
   "subtitles.fossil_frights.ff_day_complete": "Game music ends",
   "subtitles.fossil_frights.heists.alarm": "Alarm",
@@ -239,6 +240,7 @@
   "subtitles.fossil_frights.frightmas.crow": "Crow calls",
   "subtitles.fossil_frights.frightmas_star.break": "Frightmas Star breaks",
   "subtitles.fossil_frights.bunny_slippers.equip": "Bunny slippers are equipped",
+  "subtitles.fossil_frights.santasaurus_plushie.equip": "Santasaurus plushie is equipped",
 
   "ff.day_count.day": "Day %s",
   "ff.day_count.complete": "Complete Day %s",

@@ -31,6 +31,7 @@
   "ff.messages.info": "ℹ %s",
   "ff.messages.warning": "⚠ %s",
   "ff.messages.announcement": "⭐ %s",
+  "ff.messages.capture": "⚐ %s",
 
   "ff.empty": "",
 
@@ -674,6 +675,8 @@
   "ff.heist.click_to_ready": "Click to ready up",
 
   "ff.heists.capture_point": "CAPTURE POINT",
+  "ff.heists.loot_captured": "%1$s captured %2$s! (%3$s)",
+  "ff.heists.loot_captured.amount": "$%s",
   "ff.heists.scissors.found": "%s found scissors in %s",
   "ff.heists.scissors.unsafe_to_run": "It's unsafe to run with scissors.",
   "ff.heists.scissors.note.ruins": "Shears\nin Ruins",

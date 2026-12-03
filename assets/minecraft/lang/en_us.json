@@ -907,6 +907,7 @@
   "ff.tablist.in_queue.up_next": "UP NEXT",
 
   "ff.actionbar.trap.invalid_block": "Not valid block",
+  "ff.actionbar.trap.in_vents": "Cannot place trap in vents",
   "ff.actionbar.trap.too_many_basement": "Too many traps in basement",
   "ff.actionbar.trap.no_trap_to_pickup": "No trap to pick up",
   "ff.actionbar.trap.picked_up": "Picked up Trap",

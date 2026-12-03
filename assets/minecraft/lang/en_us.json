@@ -707,7 +707,7 @@
   "ff.heists.stats.most_keys_stolen": "Most Keys Stolen: %1$s (%2$s)",
   "ff.heists.stats.most_deaths": "Most Deaths: %1$s (%2$s)",
   "ff.heists.stats.most_thieves_killed": "Most Thieves Killed: %1$s (%2$s)",
-  "ffheists.stats.most_dinonog": "Most Dinonog Drank: %1$s (%2$s)"
+  "ffheists.stats.most_dinonog": "Most Dinonog Drank: %1$s (%2$s)",
 
   "ff.credits.role.game_designer": "Game Designer",
   "ff.credits.role.build_lead": "Build Lead",

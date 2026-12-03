@@ -561,5 +561,15 @@
       "item/armor/equip_leather5",
       "item/armor/equip_leather6"
     ]
+  },
+  "item.santasaurus_plushie.equip": {
+    "subtitle": "subtitles.fossil_frights.santasaurus_plushie.equip",
+    "sounds": [
+      {
+        "name": "fossil_frights:tasks/hohoho",
+        "pitch": 1.333,
+        "volume": 0.5
+      }
+    ]
   }
 }

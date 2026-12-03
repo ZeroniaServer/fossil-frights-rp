@@ -5,8 +5,8 @@
     32
   ],
   "textures": {
-    "0": "fossil_frights:items/frightmas/meganog/evil5",
-    "particle": "fossil_frights:items/frightmas/meganog/evil5"
+    "0": "fossil_frights:items/frightmas/meganog/evil",
+    "particle": "fossil_frights:items/frightmas/meganog/evil"
   },
   "elements": [
     {

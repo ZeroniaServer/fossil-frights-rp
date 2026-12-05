@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minecraft:block/light_blue_wool_slab"
+    },
+    "type=double": {
+      "model": "fossil_frights:block/cafe_rug_ew"
+    },
+    "type=top": {
+      "model": "minecraft:block/light_blue_wool_slab_top"
+    }
+  }
+}

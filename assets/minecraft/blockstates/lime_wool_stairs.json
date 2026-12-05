@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "fossil_frights:block/brick_wall_indent",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "fossil_frights:block/brick_wall_indent",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "fossil_frights:block/brick_wall_indent"
+    },
+    "facing=west": {
+      "model": "fossil_frights:block/brick_wall_indent",
+      "y": 90
+    }
+  }
+}

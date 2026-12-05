@@ -1,0 +1,22 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"particle": "block/bricks",
+		"bricks": "block/bricks"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 5],
+			"to": [16, 16, 11],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#bricks", "cullface": "north"},
+				"east": {"uv": [5, 0, 11, 16], "texture": "#bricks", "cullface": "east"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#bricks", "cullface": "south"},
+				"west": {"uv": [5, 0, 11, 16], "texture": "#bricks", "cullface": "west"},
+				"up": {"uv": [0, 5, 16, 11], "texture": "#bricks", "cullface": "up"},
+				"down": {"uv": [0, 5, 16, 11], "texture": "#bricks", "cullface": "down"}
+			}
+		}
+	]
+}

@@ -75,9 +75,7 @@
       "y": 90
     },
     "face=wall,facing=east,powered=true": {
-      "model": "minecraft:block/birch_button_pressed",
-      "uvlock": true,
-      "x": 90,
+      "model": "fossil_frights:block/toilet_roll",
       "y": 90
     },
     "face=wall,facing=north,powered=false": {
@@ -86,9 +84,7 @@
       "x": 90
     },
     "face=wall,facing=north,powered=true": {
-      "model": "minecraft:block/birch_button_pressed",
-      "uvlock": true,
-      "x": 90
+      "model": "fossil_frights:block/toilet_roll"
     },
     "face=wall,facing=south,powered=false": {
       "model": "minecraft:block/birch_button",
@@ -97,9 +93,7 @@
       "y": 180
     },
     "face=wall,facing=south,powered=true": {
-      "model": "minecraft:block/birch_button_pressed",
-      "uvlock": true,
-      "x": 90,
+      "model": "fossil_frights:block/toilet_roll",
       "y": 180
     },
     "face=wall,facing=west,powered=false": {
@@ -109,9 +103,7 @@
       "y": 270
     },
     "face=wall,facing=west,powered=true": {
-      "model": "minecraft:block/birch_button_pressed",
-      "uvlock": true,
-      "x": 90,
+      "model": "fossil_frights:block/toilet_roll",
       "y": 270
     }
   }

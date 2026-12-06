@@ -46,7 +46,6 @@ CHAR_MAP = {
     "^": "v",
     "→": "→",
     "™": "W⟘ ",
-    "⭐": "⭐",
 
     "0": "0",
     "1": "⥝",
@@ -114,7 +113,18 @@ CHAR_MAP = {
     "z": "z",
 }
 
+IGNORE_KEYS: set = {
+    "ff.messages.info",
+    "ff.messages.warning",
+    "ff.messages.announcement",
+    "ff.messages.capture",
+}
+
 def make_upside_down(string: str, translation_key) -> str:
+    if translation_key in IGNORE_KEYS:
+        print(f"Ignored translation key  {translation_key}")
+        return string
+
     leading_spaces = 0
     for i, c in enumerate(string):
         if (c == " "):

@@ -2030,8 +2030,8 @@
   "ff.settings.enable": "Enable",
   "ff.settings.disable": "Disable",
   "ff.settings.randomizer.title": "Enable Randomizer",
-  "ff.settings.randomizer.body": "Players must be removed to enable team randomizer.",
-  "ff.settings.randomizer.confirm": "Remove Players & Enable",
+  "ff.settings.randomizer.body": "Players will be reshuffled into balanced teams when the randomizer is enabled.",
+  "ff.settings.randomizer.confirm": "Reshuffle & Enable",
 
   "ff.join.random_team_beam": "Random Team Beam",
   "ff.join.random_team": "JOIN RANDOM TEAM",

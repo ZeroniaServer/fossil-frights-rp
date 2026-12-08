@@ -156,6 +156,7 @@
   "ff.messages.warning.cannot_watch_tutorial_while_parkour": "Cannot watch tutorial while in parkour.",
   "ff.messages.warning.cannot_watch_tutorial_while_temple_run": "Cannot watch tutorial while in Temple Run.",
   "ff.messages.warning.challenge_before_start": "Challenge may only be triggered before the game has begun.",
+  "ff.messages.warning.challenge_disabled_duel": "This command is disabled in Duel mode."
   "ff.messages.warning.challenge_heists_only": "This command is for Heists mode only.",
   "ff.messages.warning.challenge_invalid_amount": "Challenge must be 1000, 1250, 1500, 1750, 2000, or -1 for all loot.",
   "ff.messages.warning.challenge_only_thieves": "Only thieves can set a Heists challenge.",
@@ -661,6 +662,7 @@
   "ff.day_tracker.day": "DAY %s",
 
   "ff.heists.bossbar": "FOSSIL HEISTS: %s",
+  "ff.duel.bossbar": "DUEL: %s",
 
   "ff.heist.thief.goodluck.1": "Get thievin'",
   "ff.heist.thief.goodluck.2": "Watch for guards",
@@ -673,6 +675,7 @@
   "ff.heist.waiting_for_guard": "Waiting for guard to join",
   "ff.heist.waiting_for_guards_hologram": "Waiting for guards to start",
   "ff.heist.click_to_ready": "Click to ready up",
+  "ff.heist.bounty_locked": "%s Bounty is locked at $1250 in Duels"
 
   "ff.heists.capture_point": "CAPTURE POINT",
   "ff.heists.loot_captured": "%1$s captured %2$s! (%3$s)",
@@ -2040,8 +2043,9 @@
   "ff.messages.gamemode_switched": "%1$s switched to %2$s game mode.",
 
   "ff.gamemode.fossil_frights": "Fossil Frights",
-  "ff.gamemode.fossil_heists": "Fossil Heists",
   "ff.gamemode.party": "Party",
+  "ff.gamemode.fossil_heists": "Fossil Heists",
+  "ff.gamemode.duel": "Duel",
 
   "ff.settings.mode.party.title": "Party Mode",
   "ff.settings.mode.party.body": "Party mode opens the museum doors, letting players join and leave the game freely.\n\nRecommended for players who have beaten the game, or large groups on a call, as there's only one task book and it's easy to miss learning the content.",
@@ -2053,6 +2057,7 @@
   "ff.settings.mode.switch.frights.title": "Switch to Frights",
   "ff.settings.mode.switch.party.title": "Switch to Party",
   "ff.settings.mode.switch.heists.title": "Switch to Heists",
+  "ff.settings.mode.switch.duel.title": "Switch to Duel",
   "ff.settings.mode.switch.body": "Players must be removed before switching game modes.",
   "ff.settings.mode.switch.confirm": "Remove Players & Switch",
 

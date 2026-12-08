@@ -156,7 +156,7 @@
   "ff.messages.warning.cannot_watch_tutorial_while_parkour": "Cannot watch tutorial while in parkour.",
   "ff.messages.warning.cannot_watch_tutorial_while_temple_run": "Cannot watch tutorial while in Temple Run.",
   "ff.messages.warning.challenge_before_start": "Challenge may only be triggered before the game has begun.",
-  "ff.messages.warning.challenge_disabled_duel": "This command is disabled in Duel mode."
+  "ff.messages.warning.challenge_disabled_duel": "This command is disabled in Duel mode.",
   "ff.messages.warning.challenge_heists_only": "This command is for Heists mode only.",
   "ff.messages.warning.challenge_invalid_amount": "Challenge must be 1000, 1250, 1500, 1750, 2000, or -1 for all loot.",
   "ff.messages.warning.challenge_only_thieves": "Only thieves can set a Heists challenge.",
@@ -675,7 +675,7 @@
   "ff.heist.waiting_for_guard": "Waiting for guard to join",
   "ff.heist.waiting_for_guards_hologram": "Waiting for guards to start",
   "ff.heist.click_to_ready": "Click to ready up",
-  "ff.heist.bounty_locked": "%s Bounty is locked at $1250 in Duels"
+  "ff.heist.bounty_locked": "%s Bounty is locked at $1250 in Duels",
 
   "ff.heists.capture_point": "CAPTURE POINT",
   "ff.heists.loot_captured": "%1$s captured %2$s! (%3$s)",

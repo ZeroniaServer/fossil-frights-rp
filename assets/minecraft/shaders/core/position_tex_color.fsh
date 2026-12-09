@@ -39,7 +39,7 @@ void main() {
         discard;
     }
     // CUSTOM CODE
-    else if (color.a == 1/255. && color.rgb == vec3(1.0)) {
+    else if (color.a == 1/255. && color.rgb == vec3(123/255., 123/255., 0)) {
         discard;
     }
     // END CUSTOM CODE

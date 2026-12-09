@@ -110,6 +110,15 @@
     },
     {
       "type": "bitmap",
+      "file": "fossil_frights:font/chat_buttons/swap.png",
+      "ascent": 8,
+      "height": 11,
+      "chars": [
+        "\uE100"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "fossil_frights:font/chat_buttons/bounty/1000.png",
       "ascent": 8,
       "height": 11,

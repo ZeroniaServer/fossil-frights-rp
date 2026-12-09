@@ -66,7 +66,7 @@ void main() {
 	// get the color of the vertex
 	vec4 color = getVertexColor(Sampler0, gl_VertexIndex, texCoord0);
 	// the vertex renders air icons, offset it.
-	if (color.a == 1/255. && color.rgb == vec3(1.0)) {
+	if (color.a == 1/255. && color.rgb == vec3(123/255., 123/255., 0)) {
 		gl_Position = ProjMat * ModelViewMat * vec4(Position + vec3(0.0, 10.0, 0.0), 1.0);
 	}
 	// END CUSTOM CODE

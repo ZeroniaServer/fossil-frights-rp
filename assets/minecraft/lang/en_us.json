@@ -673,8 +673,8 @@
   "ff.day_tracker.day": "DAY %s",
 
   "ff.heists.bossbar": "FOSSIL HEISTS: %s",
-  "ff.duel.bossbar": "ROUND ONE: %s",
-  "ff.duel.bossbar": "ROUND TWO: %s",
+  "ff.duel.bossbar_one": "ROUND ONE: %s",
+  "ff.duel.bossbar_two": "ROUND TWO: %s",
 
   "ff.heist.thief.goodluck.1": "Get thievin'",
   "ff.heist.thief.goodluck.2": "Watch for guards",

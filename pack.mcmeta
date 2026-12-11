@@ -12,8 +12,8 @@
         "fallback": "Official Resource Pack"
       }
     ],
-    "min_format": 97,
-    "max_format": 97
+    "min_format": 104,
+    "max_format": 104
   },
   "language": {
     "caveman_zeronia": {
@@ -26,8 +26,8 @@
     "entries": [
       {
         "directory": "realms",
-        "min_format": 97,
-        "max_format": 97
+        "min_format": 104,
+        "max_format": 104
       }
     ]
   }

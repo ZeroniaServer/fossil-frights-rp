@@ -6,7 +6,7 @@
     },
     "passes": [
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "fossil_frights:post/ntsc_encode",
             "inputs": [
                 {
@@ -18,7 +18,7 @@
             "output": "swap"
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "fossil_frights:post/ntsc_decode",
             "inputs": [
                 {
@@ -30,7 +30,7 @@
             "output": "swap2"
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "minecraft:post/color_convolve",
             "inputs": [
                 {
@@ -60,7 +60,7 @@
             "output": "minecraft:main"
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "minecraft:post/box_blur",
             "inputs": [
                 {
@@ -87,7 +87,7 @@
         },
         
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "fossil_frights:post/shatter",
             "inputs": [
                 {
@@ -158,7 +158,7 @@
             "output": "swap2"
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "fossil_frights:post/scan_pincushion",
             "inputs": [
                 {
@@ -169,7 +169,7 @@
             "output": "swap"
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "minecraft:post/blit",
             "inputs": [
                 {

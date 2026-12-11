@@ -10,7 +10,7 @@
         {
             "_comment": "Copy the persistent data buffer so the data pass can read the previous frame while writing the new one.",
             "fragment_shader": "shader_selector:post/internal/blit",
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "inputs": [
                 {
                     "sampler_name": "In",
@@ -22,7 +22,7 @@
         {
             "_comment": "Read the marker pixels out of minecraft:main and update the persistent data buffer.",
             "fragment_shader": "shader_selector:post/data",
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "inputs": [
                 {
                     "sampler_name": "Data",
@@ -38,7 +38,7 @@
         {
             "_comment": "Erase the marker pixels from the visible frame.",
             "fragment_shader": "shader_selector:post/internal/remove_particles",
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "inputs": [
                 {
                     "sampler_name": "Main",
@@ -50,7 +50,7 @@
         {
             "_comment": "Febreeze post effect",
             "fragment_shader": "fossil_frights:post/febreeze",
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "inputs": [
                 {
                     "sampler_name": "Main",
@@ -64,7 +64,7 @@
             "output": "swap"
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "minecraft:post/blit",
             "inputs": [
                 {

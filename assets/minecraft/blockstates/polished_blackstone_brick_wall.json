@@ -1,6 +1,18 @@
 {
   "multipart": [
     {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "false"
+      },
+      "apply": {
+        "model": "minecraft:block/powder_snow"
+      }
+    },
+    {
       "apply": {
         "model": "minecraft:block/polished_blackstone_brick_wall_post"
       },

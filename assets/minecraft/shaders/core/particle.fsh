@@ -17,8 +17,10 @@ layout(location = 2) in vec2 texCoord0;
 layout(location = 3) in vec4 vertexColor;
 
 // CUSTOM CODE
+#ifndef OIT_ALPHA_ONLY
 layout(location = 4) in vec4 lightMapColor;
 layout(location = 5) in vec4 maxLightMapColor;
+#endif
 
 // ShaderSelector
 layout(location = 6) flat in int isMarker;
@@ -32,13 +34,13 @@ layout(location = 0) out vec4 fragColor;
 #endif
 
 vec4 calculateFinalColor(vec4 color) {
+    color = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, FogColor);
+
     #ifdef OIT_ACCUMULATE
     color = sampleColorForAccumulation(color);
-    vec4 fogColor = vec4(FogColor.rgb * color.a, FogColor.a);
-    #else
-    vec4 fogColor = FogColor;
     #endif
-    return apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, fogColor);
+
+    return color;
 }
 
 void main() {
@@ -56,6 +58,9 @@ void main() {
             #ifdef OIT_ALPHA_ONLY
             executeAlphaOnlyPhase(gl_FragCoord.z, 1.0);
             #else
+            #if defined(OIT_ACCUMULATE) && defined(RENDERPEARL_EXPLICIT_DEPTH_INVARIANCE)
+            gl_FragDepth = gl_FragCoord.z;
+            #endif
             fragColor = vec4(iColor.rgb, 255) / 255.0;
             #endif
         } else {
@@ -80,7 +85,9 @@ void main() {
     // Multiplies color for antigravity particles
     else if (check_alpha(alpha, 249.0)) {
         vec4 antiGravityColor = vec4(66/255., 29/255., 208/255., 1);
+        #ifndef OIT_ALPHA_ONLY
         color = texture(Sampler0, texCoord0) * antiGravityColor * mix(lightMapColor, maxLightMapColor, 0.5) * ColorModulator;
+        #endif
         color.a = 1;
     }
     // END CUSTOM CODE

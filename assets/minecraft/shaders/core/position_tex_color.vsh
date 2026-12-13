@@ -1,17 +1,8 @@
 #version 330
 #extension GL_ARB_separate_shader_objects : require
 
-// Can't moj_import in things used during startup, when resource packs don't exist.
-// This is a copy of dynamicimports.glsl and projection.glsl
-layout(std140) uniform DynamicTransforms {
-    mat4 ModelViewMat;
-    mat4 TextureMat;
-    vec4 ColorModulator;
-    vec3 ModelOffset;
-};
-layout(std140) uniform Projection {
-    mat4 ProjMat;
-};
+#include <minecraft:dynamictransforms.glsl>
+#include <minecraft:projection.glsl>
 
 // CUSTOM CODE
 uniform sampler2D Sampler0;
@@ -66,7 +57,7 @@ void main() {
 	// get the color of the vertex
 	vec4 color = getVertexColor(Sampler0, gl_VertexIndex, texCoord0);
 	// the vertex renders air icons, offset it.
-	if (color.a == 1/255. && color.rgb == vec3(1.0)) {
+	if (color.a == 1/255. && color.rgb == vec3(123/255., 123/255., 0)) {
 		gl_Position = ProjMat * ModelViewMat * vec4(Position + vec3(0.0, 10.0, 0.0), 1.0);
 	}
 	// END CUSTOM CODE

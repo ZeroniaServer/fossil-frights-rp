@@ -824,6 +824,8 @@
   "ff.button.invite_accept.override": "",
   "ff.button.leave_now": "",
   "ff.button.leave_now.override": "",
+  "ff.button.end": "\uE118",
+  "ff.duel.surpassed": "%s surpassed $%s loot captured in Round 1. %s",
   "ff.button.swap_now": "",
   "ff.button.swap_now.override": "",
   "ff.button.heist_ready": "",

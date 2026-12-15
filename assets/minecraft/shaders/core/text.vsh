@@ -37,8 +37,7 @@ void main() {
 #endif
     texCoord0 = UV0;
 
-// custom text colors
-#ifdef AFFECTED_BY_FOG_AND_LIGHT
+    // custom text colors
     // speedrun timer
     if (Color.rgb == vec3(172/255., 168/255., 0)) {
         // nudge it some
@@ -156,5 +155,4 @@ void main() {
         gl_Position = ProjMat * ModelViewMat * vec4(newPos, 1.0);
         vertexColor.rgb = vec3(1, 170/255., 0)/4.;
     }
-#endif
 }

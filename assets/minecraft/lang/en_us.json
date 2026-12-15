@@ -723,7 +723,7 @@
   "ff.heists.thieves": "THIEVES",
   "ff.heists.thieves_not_ready": "Thieves are\nnot ready",
   "ff.heists.guards": "GUARDS",
-  "ff.duel.round_result": "Round %s: %s collected $%s",
+  "ff.duel.round_result": "Round %s: %s captured $%s",
   "ff.duel.winner": "%s won the duel by capturing $%s in Round %s.",
   "ff.duel.draw_title": "Duel Draw",
   "ff.duel.draw": "The duel is a draw! Both teams collected $%s.",

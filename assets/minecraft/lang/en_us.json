@@ -84,7 +84,7 @@
   "ff.messages.info.victory_swap.loser": "Better luck next round. The teams will be swapped in 30 seconds.",
   "ff.messages.info.victory_leave.winner": "Congratulations. The game will reset in 30 seconds.",
   "ff.messages.info.victory_swap.winner": "Congratulations. The teams will be swapped in 30 seconds.",
-  "ff.messages.info.challenge_max": "%s has set the maximum bounty for a challenge.",
+  "ff.messages.info.challenge_max": "%s has set the bounty to the maximum value for a challenge.",
   "ff.messages.info.challenge_set": "%1$s set the bounty to $%2$s for a challenge.",
   "ff.messages.info.challenge_original": "%s returned the bounty to its original value of $1000.",
   "ff.messages.info.settings": "%1$s: %2$s",
@@ -689,7 +689,7 @@
   "ff.heist.waiting_for_guard": "Waiting for guard to join",
   "ff.heist.waiting_for_guards_hologram": "Waiting for guards to start",
   "ff.heist.click_to_ready": "Click to ready up",
-  "ff.heist.bounty_locked": "%s Bounty is locked to All in Duels",
+  "ff.heist.bounty_locked": "%s Bounty is locked to $ALL in Duels",
 
   "ff.heists.capture_point": "CAPTURE POINT",
   "ff.heists.loot_captured": "%1$s captured %2$s! (%3$s)",

@@ -673,6 +673,7 @@
   "ff.day_tracker.day": "DAY %s",
 
   "ff.heists.bossbar": "FOSSIL HEISTS: %s",
+  "ff.duel.sidebar_captured": "$%s Captured",
   "ff.duel.bossbar_one": "ROUND ONE: %s",
   "ff.duel.bossbar_two": "ROUND TWO: %s",
 

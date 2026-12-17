@@ -1953,8 +1953,15 @@
   "ff.settings.randomizer.body": "Players must be removed to enable team randomizer.",
   "ff.settings.randomizer.confirm": "Remove Players & Enable",
 
-  "ff.join.random_team_beam": "Random Team Beam",
-  "ff.join.random_team": "JOIN RANDOM TEAM",
+  "ff.join_pad.join": "JOIN",
+  "ff.join_pad.queue": "JOIN QUEUE",
+  "ff.join_pad.party": "JOIN PARTY",
+  "ff.join_pad.random": "JOIN RANDOM TEAM",
+
+  "ff.join_pad.guards": "JOIN GUARD",
+  "ff.join_pad.thieves": "JOIN THIEF",
+
+  "ff.join_pad.spectate": "SPECTATE",
 
   "ff.messages.gamemode_switched": "%1$s switched to %2$s game mode.",
 

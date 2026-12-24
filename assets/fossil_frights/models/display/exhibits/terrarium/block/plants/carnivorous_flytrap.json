@@ -4,8 +4,8 @@
 	"render_type": "cutout",
 	"texture_size": [64, 64],
 	"textures": {
-		"carnivorous_flytrap": "fossil_frights:display/exhibits/terrarium/carnivorous_flytrap",
-		"particle": "#carnivorous_flytrap"
+		"plant": "fossil_frights:display/exhibits/terrarium/carnivorous_flytrap",
+		"particle": "#plant"
 	},
 	"elements": [
 		{
@@ -14,12 +14,12 @@
 			"to": [8, 22.25, 12.5],
 			"rotation": {"angle": 5, "axis": "y", "origin": [7, -1.75, 7.5]},
 			"faces": {
-				"north": {"uv": [0, 0, 0, 6], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [7.5, 3.75, 9.75, 9.75], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [0, 0, 0, 6], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [7.5, 3.75, 9.75, 9.75], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 0, 2.25], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 2.25, 0, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [0, 0, 0, 6], "texture": "#plant"},
+				"east": {"uv": [7.5, 3.75, 9.75, 9.75], "texture": "#plant"},
+				"south": {"uv": [0, 0, 0, 6], "texture": "#plant"},
+				"west": {"uv": [7.5, 3.75, 9.75, 9.75], "texture": "#plant"},
+				"up": {"uv": [0, 0, 0, 2.25], "texture": "#plant"},
+				"down": {"uv": [0, 2.25, 0, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -28,12 +28,12 @@
 			"to": [14, 2.45, 22],
 			"rotation": {"angle": -45, "axis": "x", "origin": [8, 2.45, 20]},
 			"faces": {
-				"north": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [0, 0, 0, 1.25], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [0, 0, 0, 1.25], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 2.75, 0], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 0, 2.75, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#plant"},
+				"east": {"uv": [0, 0, 0, 1.25], "texture": "#plant"},
+				"south": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#plant"},
+				"west": {"uv": [0, 0, 0, 1.25], "texture": "#plant"},
+				"up": {"uv": [0, 0, 2.75, 0], "texture": "#plant"},
+				"down": {"uv": [0, 0, 2.75, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -42,12 +42,12 @@
 			"to": [14, -0.25, 22.7],
 			"rotation": {"angle": -17.5, "axis": "x", "origin": [8, -2.25, 8.7]},
 			"faces": {
-				"north": {"uv": [2.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [0, 0, 3.5, 0], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [2.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [0, 0, 3.5, 0], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 7.75, 2.75, 11.25], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 7.75, 2.75, 11.25], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [2.75, 0, 0, 0], "texture": "#plant"},
+				"east": {"uv": [0, 0, 3.5, 0], "texture": "#plant"},
+				"south": {"uv": [2.75, 0, 0, 0], "texture": "#plant"},
+				"west": {"uv": [0, 0, 3.5, 0], "texture": "#plant"},
+				"up": {"uv": [0, 7.75, 2.75, 11.25], "texture": "#plant"},
+				"down": {"uv": [0, 7.75, 2.75, 11.25], "texture": "#plant"}
 			}
 		},
 		{
@@ -56,12 +56,12 @@
 			"to": [14, 2.45, -6],
 			"rotation": {"angle": 45, "axis": "x", "origin": [8, 2.45, -4]},
 			"faces": {
-				"north": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [0, 0, 0, 1.25], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [0, 0, 0, 1.25], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 2.75, 0], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 0, 2.75, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#plant"},
+				"east": {"uv": [0, 0, 0, 1.25], "texture": "#plant"},
+				"south": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#plant"},
+				"west": {"uv": [0, 0, 0, 1.25], "texture": "#plant"},
+				"up": {"uv": [0, 0, 2.75, 0], "texture": "#plant"},
+				"down": {"uv": [0, 0, 2.75, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -70,12 +70,12 @@
 			"to": [14, -0.25, 7.3],
 			"rotation": {"angle": 17.5, "axis": "x", "origin": [8, -2.25, 7.3]},
 			"faces": {
-				"north": {"uv": [2.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [0, 0, 3.5, 0], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [2.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [0, 0, 3.5, 0], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 11.25, 2.75, 7.75], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 7.75, 2.75, 11.25], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [2.75, 0, 0, 0], "texture": "#plant"},
+				"east": {"uv": [0, 0, 3.5, 0], "texture": "#plant"},
+				"south": {"uv": [2.75, 0, 0, 0], "texture": "#plant"},
+				"west": {"uv": [0, 0, 3.5, 0], "texture": "#plant"},
+				"up": {"uv": [0, 11.25, 2.75, 7.75], "texture": "#plant"},
+				"down": {"uv": [0, 7.75, 2.75, 11.25], "texture": "#plant"}
 			}
 		},
 		{
@@ -84,12 +84,12 @@
 			"to": [22, 2.45, 13],
 			"rotation": {"angle": 45, "axis": "z", "origin": [20, 2.45, 7]},
 			"faces": {
-				"north": {"uv": [0, 0, 0, 1.25], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [0, 0, 0, 1.25], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 0, 2.75], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 2.75, 0, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [0, 0, 0, 1.25], "texture": "#plant"},
+				"east": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#plant"},
+				"south": {"uv": [0, 0, 0, 1.25], "texture": "#plant"},
+				"west": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#plant"},
+				"up": {"uv": [0, 0, 0, 2.75], "texture": "#plant"},
+				"down": {"uv": [0, 2.75, 0, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -98,12 +98,12 @@
 			"to": [22.7, -0.25, 13],
 			"rotation": {"angle": 17.5, "axis": "z", "origin": [8.7, -2.25, 7]},
 			"faces": {
-				"north": {"uv": [0, 0, 3.5, 0], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [2.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [0, 0, 3.5, 0], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [2.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [7.75, 0, 11.25, 2.75], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [7.75, 2.75, 11.25, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [0, 0, 3.5, 0], "texture": "#plant"},
+				"east": {"uv": [2.75, 0, 0, 0], "texture": "#plant"},
+				"south": {"uv": [0, 0, 3.5, 0], "texture": "#plant"},
+				"west": {"uv": [2.75, 0, 0, 0], "texture": "#plant"},
+				"up": {"uv": [7.75, 0, 11.25, 2.75], "texture": "#plant"},
+				"down": {"uv": [7.75, 2.75, 11.25, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -112,12 +112,12 @@
 			"to": [-6, 2.45, 13],
 			"rotation": {"angle": -45, "axis": "z", "origin": [-4, 2.45, 7]},
 			"faces": {
-				"north": {"uv": [0, 0, 0, 1.25], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [0, 0, 0, 1.25], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 0, 2.75], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 2.75, 0, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [0, 0, 0, 1.25], "texture": "#plant"},
+				"east": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#plant"},
+				"south": {"uv": [0, 0, 0, 1.25], "texture": "#plant"},
+				"west": {"uv": [10.5, 9.25, 13.25, 10.5], "texture": "#plant"},
+				"up": {"uv": [0, 0, 0, 2.75], "texture": "#plant"},
+				"down": {"uv": [0, 2.75, 0, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -126,12 +126,12 @@
 			"to": [7.3, -0.25, 13],
 			"rotation": {"angle": -17.5, "axis": "z", "origin": [7.3, -2.25, 7]},
 			"faces": {
-				"north": {"uv": [0, 0, 3.5, 0], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [2.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [0, 0, 3.5, 0], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [2.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [11.25, 0, 7.75, 2.75], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [7.75, 2.75, 11.25, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [0, 0, 3.5, 0], "texture": "#plant"},
+				"east": {"uv": [2.75, 0, 0, 0], "texture": "#plant"},
+				"south": {"uv": [0, 0, 3.5, 0], "texture": "#plant"},
+				"west": {"uv": [2.75, 0, 0, 0], "texture": "#plant"},
+				"up": {"uv": [11.25, 0, 7.75, 2.75], "texture": "#plant"},
+				"down": {"uv": [7.75, 2.75, 11.25, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -140,12 +140,12 @@
 			"to": [8, 25.4, 15.5],
 			"rotation": {"angle": 10, "axis": "z", "origin": [-6.4, 25.4, 0.5]},
 			"faces": {
-				"north": {"uv": [0, 0, 0, 1.5], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [9.75, 6.25, 13.5, 7.75], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [0, 0, 0, 1.5], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [6.75, 9.75, 10.5, 11.25], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 0, 3.75], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 3.75, 0, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [0, 0, 0, 1.5], "texture": "#plant"},
+				"east": {"uv": [9.75, 6.25, 13.5, 7.75], "texture": "#plant"},
+				"south": {"uv": [0, 0, 0, 1.5], "texture": "#plant"},
+				"west": {"uv": [6.75, 9.75, 10.5, 11.25], "texture": "#plant"},
+				"up": {"uv": [0, 0, 0, 3.75], "texture": "#plant"},
+				"down": {"uv": [0, 3.75, 0, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -154,12 +154,12 @@
 			"to": [-7, 25.4, 15.5],
 			"rotation": {"angle": 10, "axis": "z", "origin": [-6.4, 25.4, 0.5]},
 			"faces": {
-				"north": {"uv": [0, 0, 0, 1.5], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [0, 0, 0, 1.5], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 0, 3.75], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 3.75, 0, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [0, 0, 0, 1.5], "texture": "#plant"},
+				"east": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#plant"},
+				"south": {"uv": [0, 0, 0, 1.5], "texture": "#plant"},
+				"west": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#plant"},
+				"up": {"uv": [0, 0, 0, 3.75], "texture": "#plant"},
+				"down": {"uv": [0, 3.75, 0, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -168,12 +168,12 @@
 			"to": [8, 25.1, 0.5],
 			"rotation": {"angle": 10, "axis": "z", "origin": [-6.4, 25.4, 0.5]},
 			"faces": {
-				"north": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [0, 0, 0, 1.5], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [0, 0, 0, 1.5], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 3.75, 0], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 0, 3.75, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#plant"},
+				"east": {"uv": [0, 0, 0, 1.5], "texture": "#plant"},
+				"south": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#plant"},
+				"west": {"uv": [0, 0, 0, 1.5], "texture": "#plant"},
+				"up": {"uv": [0, 0, 3.75, 0], "texture": "#plant"},
+				"down": {"uv": [0, 0, 3.75, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -182,12 +182,12 @@
 			"to": [8, 19.4, 15.5],
 			"rotation": {"angle": 10, "axis": "z", "origin": [-6.4, 25.4, 0.5]},
 			"faces": {
-				"north": {"uv": [3.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [3.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [3.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [3.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 4, 3.75, 7.75], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 7.75, 3.75, 4], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [3.75, 0, 0, 0], "texture": "#plant"},
+				"east": {"uv": [3.75, 0, 0, 0], "texture": "#plant"},
+				"south": {"uv": [3.75, 0, 0, 0], "texture": "#plant"},
+				"west": {"uv": [3.75, 0, 0, 0], "texture": "#plant"},
+				"up": {"uv": [0, 4, 3.75, 7.75], "texture": "#plant"},
+				"down": {"uv": [0, 7.75, 3.75, 4], "texture": "#plant"}
 			}
 		},
 		{
@@ -196,12 +196,12 @@
 			"to": [8, 25.4, 15.5],
 			"rotation": {"angle": 10, "axis": "z", "origin": [-6.4, 25.4, 0.5]},
 			"faces": {
-				"north": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [0, 0, 0, 1.5], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [0, 0, 0, 1.5], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 3.75, 0], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 0, 3.75, 0], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#plant"},
+				"east": {"uv": [0, 0, 0, 1.5], "texture": "#plant"},
+				"south": {"uv": [9.75, 7.75, 13.5, 9.25], "texture": "#plant"},
+				"west": {"uv": [0, 0, 0, 1.5], "texture": "#plant"},
+				"up": {"uv": [0, 0, 3.75, 0], "texture": "#plant"},
+				"down": {"uv": [0, 0, 3.75, 0], "texture": "#plant"}
 			}
 		},
 		{
@@ -210,12 +210,12 @@
 			"to": [8, 21.4, 15.5],
 			"rotation": {"angle": 10, "axis": "z", "origin": [-6.4, 25.4, 0.5]},
 			"faces": {
-				"north": {"uv": [3.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [3.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [3.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [3.75, 0, 0, 0], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [4, 0, 7.75, 3.75], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [3.75, 4, 7.5, 7.75], "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [3.75, 0, 0, 0], "texture": "#plant"},
+				"east": {"uv": [3.75, 0, 0, 0], "texture": "#plant"},
+				"south": {"uv": [3.75, 0, 0, 0], "texture": "#plant"},
+				"west": {"uv": [3.75, 0, 0, 0], "texture": "#plant"},
+				"up": {"uv": [4, 0, 7.75, 3.75], "texture": "#plant"},
+				"down": {"uv": [3.75, 4, 7.5, 7.75], "texture": "#plant"}
 			}
 		},
 		{
@@ -224,12 +224,12 @@
 			"to": [9.1, 31.9, 15.76],
 			"rotation": {"angle": -7.5, "axis": "z", "origin": [-4.8, 34.9, 0.5]},
 			"faces": {
-				"north": {"uv": [2.75, 7.75, 6.75, 9.5], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [0, 0, 0, 1.75], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [6.75, 7.75, 2.75, 9.5], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [0, 0, 0, 1.75], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 3.75, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 0, 3.75, 0], "rotation": 180, "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [2.75, 7.75, 6.75, 9.5], "texture": "#plant"},
+				"east": {"uv": [0, 0, 0, 1.75], "texture": "#plant"},
+				"south": {"uv": [6.75, 7.75, 2.75, 9.5], "texture": "#plant"},
+				"west": {"uv": [0, 0, 0, 1.75], "texture": "#plant"},
+				"up": {"uv": [0, 0, 3.75, 0], "rotation": 180, "texture": "#plant"},
+				"down": {"uv": [0, 0, 3.75, 0], "rotation": 180, "texture": "#plant"}
 			}
 		},
 		{
@@ -238,12 +238,12 @@
 			"to": [-6.9, 31.9, 15.75],
 			"rotation": {"angle": -7.5, "axis": "z", "origin": [-4.8, 34.9, 0.5]},
 			"faces": {
-				"north": {"uv": [0, 0, 0, 1.75], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [2.75, 9.5, 6.75, 11.25], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [0, 0, 0, 1.75], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [2.75, 9.5, 6.75, 11.25], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 3.75, 0, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 0, 0, 3.75], "rotation": 180, "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [0, 0, 0, 1.75], "texture": "#plant"},
+				"east": {"uv": [2.75, 9.5, 6.75, 11.25], "texture": "#plant"},
+				"south": {"uv": [0, 0, 0, 1.75], "texture": "#plant"},
+				"west": {"uv": [2.75, 9.5, 6.75, 11.25], "texture": "#plant"},
+				"up": {"uv": [0, 3.75, 0, 0], "rotation": 180, "texture": "#plant"},
+				"down": {"uv": [0, 0, 0, 3.75], "rotation": 180, "texture": "#plant"}
 			}
 		},
 		{
@@ -252,12 +252,12 @@
 			"to": [9.1, 31.9, 15.75],
 			"rotation": {"angle": -7.5, "axis": "z", "origin": [-4.8, 34.9, 0.5]},
 			"faces": {
-				"north": {"uv": [0, 0, 0, 1.75], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [9.75, 2.75, 13.75, 4.5], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [0, 0, 0, 1.75], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [9.75, 4.5, 13.75, 6.25], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 3.75, 0, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 0, 0, 3.75], "rotation": 180, "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [0, 0, 0, 1.75], "texture": "#plant"},
+				"east": {"uv": [9.75, 2.75, 13.75, 4.5], "texture": "#plant"},
+				"south": {"uv": [0, 0, 0, 1.75], "texture": "#plant"},
+				"west": {"uv": [9.75, 4.5, 13.75, 6.25], "texture": "#plant"},
+				"up": {"uv": [0, 3.75, 0, 0], "rotation": 180, "texture": "#plant"},
+				"down": {"uv": [0, 0, 0, 3.75], "rotation": 180, "texture": "#plant"}
 			}
 		},
 		{
@@ -266,12 +266,12 @@
 			"to": [9.1, 31.9, 0.24],
 			"rotation": {"angle": -7.5, "axis": "z", "origin": [-4.8, 34.4, 0.5]},
 			"faces": {
-				"north": {"uv": [2.75, 7.75, 6.75, 9.5], "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [0, 0, 0, 1.75], "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [6.75, 7.75, 2.75, 9.5], "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [0, 0, 0, 1.75], "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 3.75, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 0, 3.75, 0], "rotation": 180, "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [2.75, 7.75, 6.75, 9.5], "texture": "#plant"},
+				"east": {"uv": [0, 0, 0, 1.75], "texture": "#plant"},
+				"south": {"uv": [6.75, 7.75, 2.75, 9.5], "texture": "#plant"},
+				"west": {"uv": [0, 0, 0, 1.75], "texture": "#plant"},
+				"up": {"uv": [0, 0, 3.75, 0], "rotation": 180, "texture": "#plant"},
+				"down": {"uv": [0, 0, 3.75, 0], "rotation": 180, "texture": "#plant"}
 			}
 		},
 		{
@@ -280,12 +280,12 @@
 			"to": [9.1, 31.9, 15.75],
 			"rotation": {"angle": -7.5, "axis": "z", "origin": [-4.8, 34.9, 0.5]},
 			"faces": {
-				"north": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [3.75, 4, 0, 7.75], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [0, 4, 3.75, 7.75], "rotation": 180, "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#plant"},
+				"east": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#plant"},
+				"south": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#plant"},
+				"west": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#plant"},
+				"up": {"uv": [3.75, 4, 0, 7.75], "rotation": 180, "texture": "#plant"},
+				"down": {"uv": [0, 4, 3.75, 7.75], "rotation": 180, "texture": "#plant"}
 			}
 		},
 		{
@@ -294,12 +294,12 @@
 			"to": [9.1, 29.9, 15.75],
 			"rotation": {"angle": -7.5, "axis": "z", "origin": [-4.8, 34.9, 0.5]},
 			"faces": {
-				"north": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"east": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"south": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"west": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#carnivorous_flytrap"},
-				"up": {"uv": [0, 0, 4, 4], "texture": "#carnivorous_flytrap"},
-				"down": {"uv": [4, 0, 7.75, 3.75], "rotation": 180, "texture": "#carnivorous_flytrap"}
+				"north": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#plant"},
+				"east": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#plant"},
+				"south": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#plant"},
+				"west": {"uv": [3.75, 0, 0, 0], "rotation": 180, "texture": "#plant"},
+				"up": {"uv": [0, 0, 4, 4], "texture": "#plant"},
+				"down": {"uv": [4, 0, 7.75, 3.75], "rotation": 180, "texture": "#plant"}
 			}
 		}
 	]

@@ -2,31 +2,29 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "fossil_frights:display/map/locator_dot",
-		"emissive": "fossil_frights:display/map/locator_dot_emissive",
-		"particle": "fossil_frights:display/map/locator_dot"
+		"dot": "fossil_frights:display/map/locator_dot",
+		"dot_emissive": "fossil_frights:display/map/locator_dot_emissive",
+		"particle": "#dot"
 	},
 	"elements": [
 		{
 			"name": "locator_dot",
 			"from": [5.5, 0, -0.1],
 			"to": [10.5, 5, -0.1],
-			"rotation": {"angle": 0, "axis": "y", "origin": [5.5, 0, -0.1]},
 			"faces": {
-				"north": {"uv": [0, 0, 5, 5], "texture": "#0"},
-				"south": {"uv": [0, 0, 5, 5], "texture": "#0"}
+				"north": {"uv": [0, 0, 5, 5], "texture": "#dot"},
+				"south": {"uv": [0, 0, 5, 5], "texture": "#dot"}
 			}
 		},
 		{
 			"name": "locator_dot_emissive",
 			"from": [5.5, 0, -0.1],
 			"to": [10.5, 5, -0.1],
-			"shade_direction_override": "up",
 			"light_emission": 15,
-			"rotation": {"angle": 0, "axis": "y", "origin": [5.5, 0, -0.1]},
+			"shade_direction_override": "up",
 			"faces": {
-				"north": {"uv": [0, 0, 5, 5], "texture": "#emissive"},
-				"south": {"uv": [0, 0, 5, 5], "texture": "#emissive"}
+				"north": {"uv": [0, 0, 5, 5], "texture": "#dot_emissive"},
+				"south": {"uv": [0, 0, 5, 5], "texture": "#dot_emissive"}
 			}
 		}
 	],

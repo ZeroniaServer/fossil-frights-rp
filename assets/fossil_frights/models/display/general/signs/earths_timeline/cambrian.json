@@ -3,18 +3,17 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"1": "fossil_frights:display/general/signs/earths_timeline/cambrian",
-		"2": "fossil_frights:display/general/signs/earths_timeline/large_sign",
-		"particle": "fossil_frights:display/general/signs/earths_timeline/large_sign"
+		"sign": "fossil_frights:display/general/signs/earths_timeline/large_sign",
+		"text": "fossil_frights:display/general/signs/earths_timeline/cambrian",
+		"particle": "#sign"
 	},
 	"elements": [
 		{
 			"name": "text",
 			"from": [-13, 1, 1.1],
 			"to": [29, 13, 1.1],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 1.1]},
 			"faces": {
-				"south": {"uv": [0, 0, 11.25, 3], "texture": "#1"}
+				"south": {"uv": [0, 0, 11.25, 3], "texture": "#text"}
 			}
 		},
 		{
@@ -22,26 +21,25 @@
 			"from": [-13, 1, 0],
 			"to": [29, 13, 1],
 			"faces": {
-				"north": {"uv": [0, 0, 10.5, 3], "texture": "#2"},
-				"east": {"uv": [0, 8, 0.25, 11], "texture": "#2"},
-				"south": {"uv": [0, 0, 10.5, 3], "texture": "#2"},
-				"west": {"uv": [0, 8, 0.25, 11], "texture": "#2"},
-				"up": {"uv": [10.5, 7.75, 0, 7.5], "texture": "#2"},
-				"down": {"uv": [10.5, 7.5, 0, 7.75], "texture": "#2"}
+				"north": {"uv": [0, 0, 10.5, 3], "texture": "#sign"},
+				"east": {"uv": [0, 8, 0.25, 11], "texture": "#sign"},
+				"south": {"uv": [0, 0, 10.5, 3], "texture": "#sign"},
+				"west": {"uv": [0, 8, 0.25, 11], "texture": "#sign"},
+				"up": {"uv": [10.5, 7.75, 0, 7.5], "texture": "#sign"},
+				"down": {"uv": [10.5, 7.5, 0, 7.75], "texture": "#sign"}
 			}
 		},
 		{
 			"name": "chain",
 			"from": [-13, 13, 0],
 			"to": [29, 16, 0],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, -1]},
 			"faces": {
-				"north": {"uv": [0, 6, 10.5, 6.75], "texture": "#2"},
-				"east": {"uv": [0, 0, 0, 0.75], "texture": "#2"},
-				"south": {"uv": [0, 6, 10.5, 6.75], "texture": "#2"},
-				"west": {"uv": [0, 0, 0, 0.75], "texture": "#2"},
-				"up": {"uv": [10.5, 0, 0, 0], "texture": "#2"},
-				"down": {"uv": [10.5, 0, 0, 0], "texture": "#2"}
+				"north": {"uv": [0, 6, 10.5, 6.75], "texture": "#sign"},
+				"east": {"uv": [0, 0, 0, 0.75], "texture": "#sign"},
+				"south": {"uv": [0, 6, 10.5, 6.75], "texture": "#sign"},
+				"west": {"uv": [0, 0, 0, 0.75], "texture": "#sign"},
+				"up": {"uv": [10.5, 0, 0, 0], "texture": "#sign"},
+				"down": {"uv": [10.5, 0, 0, 0], "texture": "#sign"}
 			}
 		}
 	],

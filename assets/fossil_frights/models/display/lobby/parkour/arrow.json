@@ -2,16 +2,16 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "fossil_frights:display/lobby/parkour/arrow",
-		"particle": "fossil_frights:display/lobby/parkour/arrow"
+		"arrow": "fossil_frights:display/lobby/parkour/arrow",
+		"particle": "#arrow"
 	},
 	"elements": [
 		{
 			"from": [0, 0, 0],
 			"to": [16, 0, 16],
 			"faces": {
-				"up": {"uv": [0, 0, 16, 16], "texture": "#0"},
-				"down": {"uv": [0, 0, 16, 16], "rotation": 180, "texture": "#0"}
+				"up": {"uv": [0, 0, 16, 16], "texture": "#arrow"},
+				"down": {"uv": [0, 0, 16, 16], "rotation": 180, "texture": "#arrow"}
 			}
 		}
 	],

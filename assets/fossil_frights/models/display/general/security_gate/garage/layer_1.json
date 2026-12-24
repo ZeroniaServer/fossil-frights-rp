@@ -2,34 +2,32 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "block/quartz_pillar_side",
-		"particle": "block/quartz_pillar_side"
+		"pillar": "block/quartz_pillar_side",
+		"particle": "#pillar"
 	},
 	"elements": [
 		{
 			"from": [0, 0, 0],
 			"to": [5.33333, 16, 16],
 			"faces": {
-				"north": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#1"},
-				"south": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#1"}
+				"north": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#pillar"},
+				"south": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#pillar"}
 			}
 		},
 		{
 			"from": [5.33333, 0, 0],
 			"to": [10.66667, 16, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [5.33333, 0, 0]},
 			"faces": {
-				"north": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#1"},
-				"south": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#1"}
+				"north": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#pillar"},
+				"south": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#pillar"}
 			}
 		},
 		{
 			"from": [10.66667, 0, 0],
 			"to": [16, 16, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [10.66667, 0, 0]},
 			"faces": {
-				"north": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#1"},
-				"south": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#1"}
+				"north": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#pillar"},
+				"south": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#pillar"}
 			}
 		}
 	]

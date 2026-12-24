@@ -3,20 +3,20 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"1": "fossil_frights:display/tasks/lab_experiment/eggs/hover_outline",
-		"6": "fossil_frights:display/tasks/lab_experiment/eggs/sniffer_egg",
-		"particle": "fossil_frights:display/tasks/lab_experiment/eggs/sniffer_egg"
+		"egg": "fossil_frights:display/tasks/lab_experiment/eggs/sniffer_egg",
+		"outline": "fossil_frights:display/tasks/lab_experiment/eggs/hover_outline",
+		"particle": "#egg"
 	},
 	"elements": [
 		{
 			"from": [1, 0, 2],
 			"to": [15, 16, 14],
 			"faces": {
-				"north": {"uv": [0, 0, 3.5, 4], "texture": "#6"},
-				"east": {"uv": [0, 4, 3, 8], "texture": "#6"},
-				"south": {"uv": [3.5, 0, 7, 4], "texture": "#6"},
-				"west": {"uv": [3, 4, 6, 8], "texture": "#6"},
-				"up": {"uv": [9.5, 7, 6, 4], "texture": "#6", "cullface": "up"}
+				"north": {"uv": [0, 0, 3.5, 4], "texture": "#egg"},
+				"east": {"uv": [0, 4, 3, 8], "texture": "#egg"},
+				"south": {"uv": [3.5, 0, 7, 4], "texture": "#egg"},
+				"west": {"uv": [3, 4, 6, 8], "texture": "#egg"},
+				"up": {"uv": [9.5, 7, 6, 4], "texture": "#egg", "cullface": "up"}
 			}
 		},
 		{
@@ -24,12 +24,12 @@
 			"from": [15.4, 16.4, 14.4],
 			"to": [0.6, 0.01, 1.6],
 			"faces": {
-				"north": {"uv": [3.5, 0, 7, 4], "rotation": 180, "texture": "#1"},
-				"east": {"uv": [3, 4, 6, 8], "rotation": 180, "texture": "#1"},
-				"south": {"uv": [0, 0, 3.5, 4], "rotation": 180, "texture": "#1"},
-				"west": {"uv": [0, 4, 3, 8], "rotation": 180, "texture": "#1"},
-				"up": {"uv": [10.5, 0, 7, 3], "rotation": 180, "texture": "#1", "cullface": "down"},
-				"down": {"uv": [9.5, 7, 6, 4], "rotation": 180, "texture": "#1", "cullface": "up"}
+				"north": {"uv": [3.5, 0, 7, 4], "rotation": 180, "texture": "#outline"},
+				"east": {"uv": [3, 4, 6, 8], "rotation": 180, "texture": "#outline"},
+				"south": {"uv": [0, 0, 3.5, 4], "rotation": 180, "texture": "#outline"},
+				"west": {"uv": [0, 4, 3, 8], "rotation": 180, "texture": "#outline"},
+				"up": {"uv": [10.5, 0, 7, 3], "rotation": 180, "texture": "#outline", "cullface": "down"},
+				"down": {"uv": [9.5, 7, 6, 4], "rotation": 180, "texture": "#outline", "cullface": "up"}
 			}
 		}
 	],

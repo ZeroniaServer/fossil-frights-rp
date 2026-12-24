@@ -1,68 +1,54 @@
 {
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
+	"parent": "fossil_frights:display/heists/heavy_items/biplane_body",
 	"texture_size": [128, 128],
-	"textures": {
-		"0": "fossil_frights:display/heists/heavy_items/biplane",
-		"particle": "fossil_frights:display/heists/heavy_items/biplane"
-	},
 	"elements": [
 		{
 			"name": "top_wing",
 			"from": [-16, 15, -10],
 			"to": [32, 17, 1],
-			"rotation": {"angle": 0, "axis": "y", "origin": [9, 5, -12]},
 			"faces": {
-				"north": {"uv": [9, 6.25, 15, 6.5], "texture": "#0"},
-				"east": {"uv": [11.375, 9, 12.75, 9.25], "texture": "#0"},
-				"south": {"uv": [9, 6.5, 15, 6.75], "texture": "#0"},
-				"west": {"uv": [10.625, 11.375, 12, 11.625], "texture": "#0"},
-				"up": {"uv": [6, 4.125, 0, 2.75], "texture": "#0"},
-				"down": {"uv": [6, 4.125, 0, 5.5], "texture": "#0"}
+				"north": {"uv": [9, 6.25, 15, 6.5], "texture": "#biplane"},
+				"east": {"uv": [11.375, 9, 12.75, 9.25], "texture": "#biplane"},
+				"south": {"uv": [9, 6.5, 15, 6.75], "texture": "#biplane"},
+				"west": {"uv": [10.625, 11.375, 12, 11.625], "texture": "#biplane"},
+				"up": {"uv": [6, 4.125, 0, 2.75], "texture": "#biplane"},
+				"down": {"uv": [6, 4.125, 0, 5.5], "texture": "#biplane"}
 			}
 		},
 		{
 			"name": "bottom_wing",
 			"from": [-16, 3, -10],
 			"to": [32, 5, 1],
-			"rotation": {"angle": 0, "axis": "y", "origin": [9, -7, -12]},
 			"faces": {
-				"north": {"uv": [9, 6.75, 15, 7], "texture": "#0"},
-				"east": {"uv": [11.5, 5.375, 12.875, 5.625], "texture": "#0"},
-				"south": {"uv": [9, 7, 15, 7.25], "texture": "#0"},
-				"west": {"uv": [11.5, 5.625, 12.875, 5.875], "texture": "#0"},
-				"up": {"uv": [6, 4.125, 0, 2.75], "texture": "#0"},
-				"down": {"uv": [6, 4.125, 0, 5.5], "texture": "#0"}
+				"north": {"uv": [9, 6.75, 15, 7], "texture": "#biplane"},
+				"east": {"uv": [11.5, 5.375, 12.875, 5.625], "texture": "#biplane"},
+				"south": {"uv": [9, 7, 15, 7.25], "texture": "#biplane"},
+				"west": {"uv": [11.5, 5.625, 12.875, 5.875], "texture": "#biplane"},
+				"up": {"uv": [6, 4.125, 0, 2.75], "texture": "#biplane"},
+				"down": {"uv": [6, 4.125, 0, 5.5], "texture": "#biplane"}
 			}
 		},
 		{
 			"name": "front_frame",
 			"from": [-16, 5, -8],
 			"to": [32, 15, -8],
-			"rotation": {"angle": 0, "axis": "y", "origin": [9, -5, -12]},
 			"faces": {
-				"north": {"uv": [0, 5.5, 6, 6.75], "texture": "#0"},
-				"south": {"uv": [0, 5.5, 6, 6.75], "texture": "#0"}
+				"north": {"uv": [0, 5.5, 6, 6.75], "texture": "#biplane"},
+				"south": {"uv": [0, 5.5, 6, 6.75], "texture": "#biplane"}
 			}
 		},
 		{
 			"name": "back_frame",
 			"from": [-16, 5, -1],
 			"to": [32, 15, -1],
-			"rotation": {"angle": 0, "axis": "z", "origin": [9, -5, -5]},
 			"faces": {
-				"north": {"uv": [0, 5.5, 6, 6.75], "texture": "#0"},
-				"south": {"uv": [0, 5.5, 6, 6.75], "texture": "#0"}
+				"north": {"uv": [0, 5.5, 6, 6.75], "texture": "#biplane"},
+				"south": {"uv": [0, 5.5, 6, 6.75], "texture": "#biplane"}
 			}
 		}
 	],
-	"display": {
-		"gui": {
-			"rotation": [30, -135, 0],
-			"translation": [-0.75, 0, 0],
-			"scale": [0.27, 0.27, 0.27]
-		}
-	},
 	"groups": [
 		{
 			"name": "landing_gear",

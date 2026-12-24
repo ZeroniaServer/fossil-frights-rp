@@ -3,50 +3,47 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"3": "fossil_frights:display/tasks/feed_plants/cotton_candy_blue",
-		"particle": "fossil_frights:display/tasks/feed_plants/cotton_candy_blue"
+		"cotton_candy": "fossil_frights:display/tasks/feed_plants/cotton_candy_blue",
+		"particle": "#cotton_candy"
 	},
 	"elements": [
 		{
 			"name": "cotton_candy_outer",
 			"from": [4.75, 5.75, 4.75],
 			"to": [11.25, 14.25, 11.25],
-			"rotation": {"angle": 0, "axis": "y", "origin": [5, 6, 5]},
 			"faces": {
-				"north": {"uv": [0, 0, 3.5, 4.5], "texture": "#3"},
-				"east": {"uv": [3.5, 0, 7, 4.5], "texture": "#3"},
-				"south": {"uv": [0, 4.5, 3.5, 9], "texture": "#3"},
-				"west": {"uv": [3.5, 4.5, 7, 9], "texture": "#3"},
-				"up": {"uv": [10.5, 3.5, 7, 0], "texture": "#3"},
-				"down": {"uv": [10.5, 3.5, 7, 7], "texture": "#3"}
+				"north": {"uv": [0, 0, 3.5, 4.5], "texture": "#cotton_candy"},
+				"east": {"uv": [3.5, 0, 7, 4.5], "texture": "#cotton_candy"},
+				"south": {"uv": [0, 4.5, 3.5, 9], "texture": "#cotton_candy"},
+				"west": {"uv": [3.5, 4.5, 7, 9], "texture": "#cotton_candy"},
+				"up": {"uv": [10.5, 3.5, 7, 0], "texture": "#cotton_candy"},
+				"down": {"uv": [10.5, 3.5, 7, 7], "texture": "#cotton_candy"}
 			}
 		},
 		{
 			"name": "cotton_candy",
 			"from": [5, 6, 5],
 			"to": [11, 14, 11],
-			"rotation": {"angle": 0, "axis": "y", "origin": [5, 6, 5]},
 			"faces": {
-				"north": {"uv": [7, 7, 10, 11], "texture": "#3"},
-				"east": {"uv": [0, 9, 3, 13], "texture": "#3"},
-				"south": {"uv": [3, 9, 6, 13], "texture": "#3"},
-				"west": {"uv": [10, 7, 13, 11], "texture": "#3"},
-				"up": {"uv": [13.5, 3, 10.5, 0], "texture": "#3"},
-				"down": {"uv": [13.5, 3, 10.5, 6], "texture": "#3"}
+				"north": {"uv": [7, 7, 10, 11], "texture": "#cotton_candy"},
+				"east": {"uv": [0, 9, 3, 13], "texture": "#cotton_candy"},
+				"south": {"uv": [3, 9, 6, 13], "texture": "#cotton_candy"},
+				"west": {"uv": [10, 7, 13, 11], "texture": "#cotton_candy"},
+				"up": {"uv": [13.5, 3, 10.5, 0], "texture": "#cotton_candy"},
+				"down": {"uv": [13.5, 3, 10.5, 6], "texture": "#cotton_candy"}
 			}
 		},
 		{
 			"name": "stick",
 			"from": [7.5, 0, 7.5],
 			"to": [8.5, 6, 8.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 7]},
 			"faces": {
-				"north": {"uv": [6, 9, 6.5, 12], "texture": "#3"},
-				"east": {"uv": [6.5, 9, 7, 12], "texture": "#3"},
-				"south": {"uv": [7, 11, 7.5, 14], "texture": "#3"},
-				"west": {"uv": [7.5, 11, 8, 14], "texture": "#3"},
-				"up": {"uv": [11, 6.5, 10.5, 6], "texture": "#3"},
-				"down": {"uv": [11, 6.5, 10.5, 7], "texture": "#3"}
+				"north": {"uv": [6, 9, 6.5, 12], "texture": "#cotton_candy"},
+				"east": {"uv": [6.5, 9, 7, 12], "texture": "#cotton_candy"},
+				"south": {"uv": [7, 11, 7.5, 14], "texture": "#cotton_candy"},
+				"west": {"uv": [7.5, 11, 8, 14], "texture": "#cotton_candy"},
+				"up": {"uv": [11, 6.5, 10.5, 6], "texture": "#cotton_candy"},
+				"down": {"uv": [11, 6.5, 10.5, 7], "texture": "#cotton_candy"}
 			}
 		}
 	],

@@ -4,78 +4,73 @@
 	"parent": "minecraft:block/button",
 	"texture_size": [32, 32],
 	"textures": {
-		"1": "block/glass_box",
-		"particle": "block/red_button"
+		"glass_box": "block/glass_box",
+		"particle": "#glass_box"
 	},
 	"elements": [
 		{
 			"name": "glass",
 			"from": [4, 1, 12],
 			"to": [12, 5, 12],
-			"rotation": {"angle": 0, "axis": "x", "origin": [8, 1, 12]},
 			"faces": {
-				"north": {"uv": [8, 2, 4, 4], "texture": "#1"},
-				"east": {"uv": [0, 0, 0, 2], "texture": "#1"},
-				"south": {"uv": [4, 2, 8, 4], "texture": "#1"},
-				"west": {"uv": [0, 0, 0, 2], "texture": "#1"},
-				"up": {"uv": [4, 0, 0, 0], "texture": "#1"},
-				"down": {"uv": [4, 0, 0, 0], "texture": "#1"}
+				"north": {"uv": [8, 2, 4, 4], "texture": "#glass_box"},
+				"east": {"uv": [0, 0, 0, 2], "texture": "#glass_box"},
+				"south": {"uv": [4, 2, 8, 4], "texture": "#glass_box"},
+				"west": {"uv": [0, 0, 0, 2], "texture": "#glass_box"},
+				"up": {"uv": [4, 0, 0, 0], "texture": "#glass_box"},
+				"down": {"uv": [4, 0, 0, 0], "texture": "#glass_box"}
 			}
 		},
 		{
 			"name": "glass",
 			"from": [12, 1, 4],
 			"to": [12, 5, 12],
-			"rotation": {"angle": 0, "axis": "x", "origin": [8, 1, 12]},
 			"faces": {
-				"north": {"uv": [0, 0, 0, 2], "texture": "#1"},
-				"east": {"uv": [4, 0, 8, 2], "texture": "#1"},
-				"south": {"uv": [0, 0, 0, 2], "texture": "#1"},
-				"west": {"uv": [8, 0, 4, 2], "texture": "#1"},
-				"up": {"uv": [0, 4, 0, 0], "texture": "#1"},
-				"down": {"uv": [0, 0, 0, 4], "texture": "#1"}
+				"north": {"uv": [0, 0, 0, 2], "texture": "#glass_box"},
+				"east": {"uv": [4, 0, 8, 2], "texture": "#glass_box"},
+				"south": {"uv": [0, 0, 0, 2], "texture": "#glass_box"},
+				"west": {"uv": [8, 0, 4, 2], "texture": "#glass_box"},
+				"up": {"uv": [0, 4, 0, 0], "texture": "#glass_box"},
+				"down": {"uv": [0, 0, 0, 4], "texture": "#glass_box"}
 			}
 		},
 		{
 			"name": "glass",
 			"from": [4, 1, 4],
 			"to": [12, 5, 4],
-			"rotation": {"angle": 0, "axis": "x", "origin": [8, 1, 12]},
 			"faces": {
-				"north": {"uv": [4, 2, 8, 4], "texture": "#1"},
-				"east": {"uv": [0, 0, 0, 2], "texture": "#1"},
-				"south": {"uv": [8, 2, 4, 4], "texture": "#1"},
-				"west": {"uv": [0, 0, 0, 2], "texture": "#1"},
-				"up": {"uv": [4, 0, 0, 0], "texture": "#1"},
-				"down": {"uv": [4, 0, 0, 0], "texture": "#1"}
+				"north": {"uv": [4, 2, 8, 4], "texture": "#glass_box"},
+				"east": {"uv": [0, 0, 0, 2], "texture": "#glass_box"},
+				"south": {"uv": [8, 2, 4, 4], "texture": "#glass_box"},
+				"west": {"uv": [0, 0, 0, 2], "texture": "#glass_box"},
+				"up": {"uv": [4, 0, 0, 0], "texture": "#glass_box"},
+				"down": {"uv": [4, 0, 0, 0], "texture": "#glass_box"}
 			}
 		},
 		{
 			"name": "glass",
 			"from": [4, 1, 4],
 			"to": [4, 5, 12],
-			"rotation": {"angle": 0, "axis": "x", "origin": [8, 1, 12]},
 			"faces": {
-				"north": {"uv": [0, 0, 0, 2], "texture": "#1"},
-				"east": {"uv": [8, 0, 4, 2], "texture": "#1"},
-				"south": {"uv": [0, 0, 0, 2], "texture": "#1"},
-				"west": {"uv": [4, 0, 8, 2], "texture": "#1"},
-				"up": {"uv": [0, 4, 0, 0], "texture": "#1"},
-				"down": {"uv": [0, 0, 0, 4], "texture": "#1"}
+				"north": {"uv": [0, 0, 0, 2], "texture": "#glass_box"},
+				"east": {"uv": [8, 0, 4, 2], "texture": "#glass_box"},
+				"south": {"uv": [0, 0, 0, 2], "texture": "#glass_box"},
+				"west": {"uv": [4, 0, 8, 2], "texture": "#glass_box"},
+				"up": {"uv": [0, 4, 0, 0], "texture": "#glass_box"},
+				"down": {"uv": [0, 0, 0, 4], "texture": "#glass_box"}
 			}
 		},
 		{
 			"name": "glass",
 			"from": [4, 5, 4],
 			"to": [12, 5, 12],
-			"rotation": {"angle": 0, "axis": "x", "origin": [8, 1, 12]},
 			"faces": {
-				"north": {"uv": [0, 0, 4, 0], "texture": "#1"},
-				"east": {"uv": [0, 0, 4, 0], "texture": "#1"},
-				"south": {"uv": [0, 0, 4, 0], "texture": "#1"},
-				"west": {"uv": [0, 0, 4, 0], "texture": "#1"},
-				"up": {"uv": [4, 4, 0, 0], "texture": "#1"},
-				"down": {"uv": [4, 0, 0, 4], "texture": "#1"}
+				"north": {"uv": [0, 0, 4, 0], "texture": "#glass_box"},
+				"east": {"uv": [0, 0, 4, 0], "texture": "#glass_box"},
+				"south": {"uv": [0, 0, 4, 0], "texture": "#glass_box"},
+				"west": {"uv": [0, 0, 4, 0], "texture": "#glass_box"},
+				"up": {"uv": [4, 4, 0, 0], "texture": "#glass_box"},
+				"down": {"uv": [4, 0, 0, 4], "texture": "#glass_box"}
 			}
 		}
 	],

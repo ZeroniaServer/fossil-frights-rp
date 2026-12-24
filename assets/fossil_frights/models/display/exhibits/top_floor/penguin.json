@@ -4,14 +4,13 @@
 	"texture_size": [32, 32],
 	"textures": {
 		"penguin": "fossil_frights:display/exhibits/top_floor/penguin",
-		"particle": "fossil_frights:display/exhibits/top_floor/penguin"
+		"particle": "#penguin"
 	},
 	"elements": [
 		{
 			"name": "body",
 			"from": [3.5, 1, 4],
 			"to": [12.5, 13, 12],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [0, 0, 4.5, 6], "texture": "#penguin"},
 				"east": {"uv": [0, 6, 4, 12], "texture": "#penguin"},
@@ -24,7 +23,6 @@
 		{
 			"from": [4.5, 13, 4.5],
 			"to": [11.5, 18, 11.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [9, 3.5, 12.5, 6], "texture": "#penguin"},
 				"east": {"uv": [7, 10, 10.5, 12.5], "texture": "#penguin"},
@@ -37,7 +35,6 @@
 			"name": "beak",
 			"from": [7, 13.5, 2.5],
 			"to": [9, 15.5, 4.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [8.5, 12.5, 9.5, 13.5], "texture": "#penguin"},
 				"east": {"uv": [9.5, 12.5, 10.5, 13.5], "texture": "#penguin"},
@@ -50,7 +47,6 @@
 			"name": "right_eyebrow",
 			"from": [8.5, 16, 4],
 			"to": [12, 18.4, 11],
-			"rotation": {"angle": 0, "axis": "y", "origin": [12.5, 3.5, 8]},
 			"faces": {
 				"north": {"uv": [12.5, 3.5, 14, 4.5], "texture": "#penguin"},
 				"east": {"uv": [12.5, 2.5, 16, 3.5], "texture": "#penguin"}
@@ -60,7 +56,6 @@
 			"name": "right_eyebrow",
 			"from": [4, 16, 4],
 			"to": [7.5, 18.4, 11],
-			"rotation": {"angle": 0, "axis": "y", "origin": [3.5, 3.5, 8]},
 			"faces": {
 				"north": {"uv": [14, 3.5, 12.5, 4.5], "texture": "#penguin"},
 				"west": {"uv": [16, 2.5, 12.5, 3.5], "texture": "#penguin"}
@@ -69,7 +64,6 @@
 		{
 			"from": [2.5, 4, 5],
 			"to": [3.5, 12, 11],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [4, 10, 4.5, 14], "texture": "#penguin"},
 				"south": {"uv": [6.5, 10, 7, 14], "texture": "#penguin"},
@@ -81,7 +75,6 @@
 		{
 			"from": [2.5, 3, 5],
 			"to": [3.5, 4, 10],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [13, 7, 13.5, 7.5], "texture": "#penguin"},
 				"south": {"uv": [13, 7.5, 13.5, 8], "texture": "#penguin"},
@@ -92,7 +85,6 @@
 		{
 			"from": [12.5, 4, 5],
 			"to": [13.5, 12, 11],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [4.5, 10, 4, 14], "texture": "#penguin"},
 				"east": {"uv": [7, 10, 4, 14], "texture": "#penguin"},
@@ -104,7 +96,6 @@
 		{
 			"from": [12.5, 3, 5],
 			"to": [13.5, 4, 10],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [13.5, 7, 13, 7.5], "texture": "#penguin"},
 				"east": {"uv": [15, 4.5, 12.5, 5], "texture": "#penguin"},
@@ -116,7 +107,6 @@
 			"name": "left_foot",
 			"from": [4.5, 0, 3],
 			"to": [7.5, 1, 8],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [13, 6, 14.5, 6.5], "texture": "#penguin"},
 				"east": {"uv": [12.5, 5, 15, 5.5], "texture": "#penguin"},
@@ -129,7 +119,6 @@
 			"name": "right_foot",
 			"from": [8.5, 0, 3],
 			"to": [11.5, 1, 8],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [14.5, 6, 13, 6.5], "texture": "#penguin"},
 				"east": {"uv": [15, 5.5, 12.5, 6], "texture": "#penguin"},

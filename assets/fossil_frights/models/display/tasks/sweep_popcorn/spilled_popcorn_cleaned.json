@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fossil_frights:items/heists/loot/popcorn",
-		"1": "fossil_frights:items/frights/medium_items/empty_popcorn_bucket",
+		"bucket": "fossil_frights:items/heists/loot/popcorn",
+		"bucket_top": "fossil_frights:items/frights/medium_items/empty_popcorn_bucket",
 		"particle": "fossil_frights:display/misc/popcorn_particle"
 	},
 	"elements": [
@@ -12,14 +12,13 @@
 			"name": "bucket",
 			"from": [5, 0, 8],
 			"to": [12, 7, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 3.5, 15.5]},
 			"faces": {
-				"north": {"uv": [10.5, 3.5, 7, 0], "rotation": 180, "texture": "#1"},
-				"east": {"uv": [0, 0, 3.5, 4], "rotation": 90, "texture": "#0"},
-				"south": {"uv": [10.5, 3.5, 7, 7], "texture": "#0"},
-				"west": {"uv": [0, 0, 3.5, 4], "rotation": 270, "texture": "#0"},
-				"up": {"uv": [0, 0, 3.5, 4], "texture": "#0"},
-				"down": {"uv": [0, 0, 3.5, 4], "rotation": 180, "texture": "#0"}
+				"north": {"uv": [10.5, 3.5, 7, 0], "rotation": 180, "texture": "#bucket_top"},
+				"east": {"uv": [0, 0, 3.5, 4], "rotation": 90, "texture": "#bucket"},
+				"south": {"uv": [10.5, 3.5, 7, 7], "texture": "#bucket"},
+				"west": {"uv": [0, 0, 3.5, 4], "rotation": 270, "texture": "#bucket"},
+				"up": {"uv": [0, 0, 3.5, 4], "texture": "#bucket"},
+				"down": {"uv": [0, 0, 3.5, 4], "rotation": 180, "texture": "#bucket"}
 			}
 		}
 	],

@@ -4,13 +4,12 @@
 	"texture_size": [32, 32],
 	"textures": {
 		"arthropleura": "fossil_frights:display/exhibits/top_floor/arthropleura",
-		"particle": "fossil_frights:display/exhibits/top_floor/arthropleura"
+		"particle": "#arthropleura"
 	},
 	"elements": [
 		{
 			"from": [5, 1, -16],
 			"to": [11, 4, -12],
-			"rotation": {"angle": 0, "axis": "y", "origin": [7, 2, -16]},
 			"faces": {
 				"north": {"uv": [8, 4.5, 11, 6], "texture": "#arthropleura"},
 				"east": {"uv": [2.5, 7.5, 4.5, 9], "texture": "#arthropleura"},
@@ -22,7 +21,6 @@
 		{
 			"from": [6, 3, -15],
 			"to": [6, 8, -13],
-			"rotation": {"angle": 0, "axis": "y", "origin": [7, 5, -15]},
 			"faces": {
 				"east": {"uv": [8, 6, 9, 8.5], "texture": "#arthropleura"},
 				"west": {"uv": [9, 6, 8, 8.5], "texture": "#arthropleura"}
@@ -76,7 +74,6 @@
 		{
 			"from": [1.2, 0.7, 1.45],
 			"to": [11.8, 5.3, 7.05],
-			"rotation": {"angle": 0, "axis": "y", "origin": [5.5, 3, 1.75]},
 			"faces": {
 				"north": {"uv": [5, 2.5, 10, 4.5], "texture": "#arthropleura"},
 				"east": {"uv": [0, 7.5, 2.5, 9.5], "texture": "#arthropleura"},
@@ -89,7 +86,6 @@
 		{
 			"from": [3.5, 0, 1.75],
 			"to": [9.5, 1, 6.75],
-			"rotation": {"angle": 0, "axis": "y", "origin": [5.5, -1, 1.75]},
 			"faces": {
 				"north": {"uv": [5.5, 2, 8.5, 2.5], "texture": "#arthropleura"},
 				"east": {"uv": [8.5, 0, 11, 0.5], "texture": "#arthropleura"},
@@ -207,7 +203,6 @@
 		{
 			"from": [4.5, 1, 24],
 			"to": [14.5, 5, 29],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8.5, 3, 24]},
 			"faces": {
 				"east": {"uv": [0, 7.5, 2.5, 9.5], "texture": "#arthropleura"},
 				"south": {"uv": [0, 0, 5.5, 2.5], "texture": "#arthropleura"},
@@ -219,7 +214,6 @@
 		{
 			"from": [6.5, 0, 24],
 			"to": [12.5, 1, 29],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8.5, -1, 24]},
 			"faces": {
 				"north": {"uv": [5.5, 2, 8.5, 2.5], "texture": "#arthropleura"},
 				"east": {"uv": [8.5, 0, 11, 0.5], "texture": "#arthropleura"},
@@ -230,7 +224,6 @@
 		{
 			"from": [10, 3, -15],
 			"to": [10, 8, -13],
-			"rotation": {"angle": 0, "axis": "y", "origin": [9, 5, -15]},
 			"faces": {
 				"east": {"uv": [8, 6, 9, 8.5], "texture": "#arthropleura"},
 				"west": {"uv": [9, 6, 8, 8.5], "texture": "#arthropleura"}

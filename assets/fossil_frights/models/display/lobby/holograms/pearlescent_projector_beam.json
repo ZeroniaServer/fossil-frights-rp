@@ -2,49 +2,45 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "fossil_frights:display/lobby/holograms/pearlescent_projector_beam_center",
-		"2": "fossil_frights:display/lobby/holograms/pearlescent_projector_beam_wall",
-		"particle": "fossil_frights:display/lobby/holograms/pearlescent_projector_beam_wall"
+		"beam": "fossil_frights:display/lobby/holograms/pearlescent_projector_beam_wall",
+		"center": "fossil_frights:display/lobby/holograms/pearlescent_projector_beam_center",
+		"particle": "#beam"
 	},
 	"elements": [
 		{
 			"name": "wall1",
 			"from": [0, 0, 0],
 			"to": [16, 5, 0],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
-				"north": {"uv": [0, 0, 16, 5], "texture": "#2"},
-				"south": {"uv": [0, 0, 16, 5], "texture": "#2"}
+				"north": {"uv": [0, 0, 16, 5], "texture": "#beam"},
+				"south": {"uv": [0, 0, 16, 5], "texture": "#beam"}
 			}
 		},
 		{
 			"name": "wall2",
 			"from": [16, 0, 0],
 			"to": [16, 5, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
-				"east": {"uv": [0, 0, 16, 5], "texture": "#2"},
-				"west": {"uv": [0, 0, 16, 5], "texture": "#2"}
+				"east": {"uv": [0, 0, 16, 5], "texture": "#beam"},
+				"west": {"uv": [0, 0, 16, 5], "texture": "#beam"}
 			}
 		},
 		{
 			"name": "wall3",
 			"from": [0, 0, 16],
 			"to": [16, 5, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
-				"north": {"uv": [0, 0, 16, 5], "texture": "#2"},
-				"south": {"uv": [0, 0, 16, 5], "texture": "#2"}
+				"north": {"uv": [0, 0, 16, 5], "texture": "#beam"},
+				"south": {"uv": [0, 0, 16, 5], "texture": "#beam"}
 			}
 		},
 		{
 			"name": "wall4",
 			"from": [0, 0, 0],
 			"to": [0, 5, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
-				"east": {"uv": [0, 0, 16, 5], "texture": "#2"},
-				"west": {"uv": [0, 0, 16, 5], "texture": "#2"}
+				"east": {"uv": [0, 0, 16, 5], "texture": "#beam"},
+				"west": {"uv": [0, 0, 16, 5], "texture": "#beam"}
 			}
 		},
 		{
@@ -52,8 +48,8 @@
 			"from": [0, 0, 8],
 			"to": [16, 16, 8],
 			"faces": {
-				"north": {"uv": [0, 0, 16, 16], "texture": "#1"},
-				"south": {"uv": [0, 0, 16, 16], "texture": "#1"}
+				"north": {"uv": [0, 0, 16, 16], "texture": "#center"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#center"}
 			}
 		}
 	],

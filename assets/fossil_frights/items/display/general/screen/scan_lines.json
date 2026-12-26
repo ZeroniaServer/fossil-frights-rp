@@ -1,0 +1,30 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "fossil_frights:display/general/screen/scan_lines",
+    "transformation": {
+      "translation": [
+        -1,
+        -0.5,
+        -0.5
+      ],
+      "left_rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "right_rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        3,
+        2,
+        1
+      ]
+    }
+  }
+}

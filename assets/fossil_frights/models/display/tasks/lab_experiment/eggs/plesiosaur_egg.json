@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"egg": "fossil_frights:display/tasks/lab_experiment/eggs/plesiosaur_egg",
-		"particle": "#egg"
+		"particle": "fossil_frights:display/tasks/lab_experiment/eggs/plesiosaur_egg",
+		"egg": "fossil_frights:display/tasks/lab_experiment/eggs/plesiosaur_egg"
 	},
 	"elements": [
 		{
@@ -45,6 +45,7 @@
 		},
 		"gui": {
 			"rotation": [30, -135, 0],
+			"translation": [0, 0.5, 0],
 			"scale": [0.625, 0.625, 0.625]
 		},
 		"fixed": {

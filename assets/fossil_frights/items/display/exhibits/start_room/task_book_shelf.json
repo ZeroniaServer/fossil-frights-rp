@@ -3,6 +3,21 @@
     "type": "minecraft:composite",
     "models": [
       {
+        "type": "minecraft:condition",
+        "property": "minecraft:component",
+        "predicate": "minecraft:custom_data",
+        "value": {
+          "ff_bookshelf_creature": true
+        },
+        "on_true": {
+          "type": "minecraft:model",
+          "model": "fossil_frights:display/exhibits/start_room/task_book_shelf/shell"
+        },
+        "on_false": {
+          "type": "minecraft:empty"
+        }
+      },
+      {
         "type": "minecraft:model",
         "model": "fossil_frights:display/exhibits/start_room/task_book_shelf/base"
       },

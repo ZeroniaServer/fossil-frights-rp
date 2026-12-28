@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "fossil_frights:block/tall_grass",
-		"tall_grass": "fossil_frights:block/tall_grass"
+		"tall_grass": "fossil_frights:block/tall_grass",
+		"particle": "#tall_grass"
 	},
 	"elements": [
 		{

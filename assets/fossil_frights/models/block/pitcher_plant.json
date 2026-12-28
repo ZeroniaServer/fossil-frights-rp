@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "fossil_frights:block/pitcher_plant",
-		"pitcher_plant": "fossil_frights:block/pitcher_plant"
+		"pitcher_plant": "fossil_frights:block/pitcher_plant",
+		"particle": "#pitcher_plant"
 	},
 	"elements": [
 		{

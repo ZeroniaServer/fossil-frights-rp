@@ -3,41 +3,40 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fossil_frights:items/frights/medium_items/credit_reel",
-		"particle": "fossil_frights:items/frights/medium_items/credit_reel"
+		"credit_reel": "fossil_frights:items/frights/medium_items/credit_reel",
+		"particle": "#credit_reel"
 	},
 	"elements": [
 		{
 			"from": [0, 0, 0],
 			"to": [16, 0, 16],
 			"faces": {
-				"up": {"uv": [0, 0, 8, 8], "texture": "#0"},
-				"down": {"uv": [0, 0, 8, 8], "texture": "#0"}
+				"up": {"uv": [0, 0, 8, 8], "texture": "#credit_reel"},
+				"down": {"uv": [0, 0, 8, 8], "texture": "#credit_reel"}
 			}
 		},
 		{
 			"from": [0, 2.1, 0],
 			"to": [16, 2.1, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 2.1, 0]},
 			"faces": {
-				"north": {"uv": [0, 0, 8, 0], "texture": "#0"},
-				"east": {"uv": [0, 0, 8, 0], "texture": "#0"},
-				"south": {"uv": [0, 0, 8, 0], "texture": "#0"},
-				"west": {"uv": [0, 0, 8, 0], "texture": "#0"},
-				"up": {"uv": [8, 8, 0, 0], "texture": "#0"},
-				"down": {"uv": [8, 0, 0, 8], "texture": "#0"}
+				"north": {"uv": [0, 0, 8, 0], "texture": "#credit_reel"},
+				"east": {"uv": [0, 0, 8, 0], "texture": "#credit_reel"},
+				"south": {"uv": [0, 0, 8, 0], "texture": "#credit_reel"},
+				"west": {"uv": [0, 0, 8, 0], "texture": "#credit_reel"},
+				"up": {"uv": [8, 8, 0, 0], "texture": "#credit_reel"},
+				"down": {"uv": [8, 0, 0, 8], "texture": "#credit_reel"}
 			}
 		},
 		{
 			"from": [4, 0.05, 4],
 			"to": [12, 2.05, 12],
 			"faces": {
-				"north": {"uv": [8, 8, 12, 9], "texture": "#0"},
-				"east": {"uv": [8, 8, 12, 9], "texture": "#0"},
-				"south": {"uv": [8, 8, 12, 9], "texture": "#0"},
-				"west": {"uv": [8, 8, 12, 9], "texture": "#0"},
-				"up": {"uv": [12, 4, 8, 0], "texture": "#0"},
-				"down": {"uv": [12, 4, 8, 8], "texture": "#0"}
+				"north": {"uv": [8, 8, 12, 9], "texture": "#credit_reel"},
+				"east": {"uv": [8, 8, 12, 9], "texture": "#credit_reel"},
+				"south": {"uv": [8, 8, 12, 9], "texture": "#credit_reel"},
+				"west": {"uv": [8, 8, 12, 9], "texture": "#credit_reel"},
+				"up": {"uv": [12, 4, 8, 0], "texture": "#credit_reel"},
+				"down": {"uv": [12, 4, 8, 8], "texture": "#credit_reel"}
 			}
 		}
 	],

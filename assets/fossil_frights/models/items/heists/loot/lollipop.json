@@ -2,33 +2,31 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "fossil_frights:items/heists/loot/lollipop",
-		"particle": "fossil_frights:items/heists/loot/lollipop"
+		"lollipop": "fossil_frights:items/heists/loot/lollipop",
+		"particle": "#lollipop"
 	},
 	"elements": [
 		{
 			"from": [7, 0, 7],
 			"to": [8, 6, 8],
-			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
 			"faces": {
-				"north": {"uv": [8, 2, 9, 8], "texture": "#0"},
-				"east": {"uv": [8, 8, 9, 14], "texture": "#0"},
-				"south": {"uv": [9, 2, 10, 8], "texture": "#0"},
-				"west": {"uv": [9, 8, 10, 14], "texture": "#0"},
-				"down": {"uv": [11, 3, 10, 4], "texture": "#0"}
+				"north": {"uv": [8, 2, 9, 8], "texture": "#lollipop"},
+				"east": {"uv": [8, 8, 9, 14], "texture": "#lollipop"},
+				"south": {"uv": [9, 2, 10, 8], "texture": "#lollipop"},
+				"west": {"uv": [9, 8, 10, 14], "texture": "#lollipop"},
+				"down": {"uv": [11, 3, 10, 4], "texture": "#lollipop"}
 			}
 		},
 		{
 			"from": [4, 6, 7],
 			"to": [11, 13, 8],
-			"rotation": {"angle": 0, "axis": "y", "origin": [7, 8, 7]},
 			"faces": {
-				"north": {"uv": [0, 0, 7, 7], "texture": "#0"},
-				"east": {"uv": [7, 0, 8, 7], "texture": "#0"},
-				"south": {"uv": [0, 7, 7, 14], "texture": "#0"},
-				"west": {"uv": [7, 7, 8, 14], "texture": "#0"},
-				"up": {"uv": [15, 1, 8, 0], "texture": "#0"},
-				"down": {"uv": [15, 1, 8, 2], "texture": "#0"}
+				"north": {"uv": [0, 0, 7, 7], "texture": "#lollipop"},
+				"east": {"uv": [7, 0, 8, 7], "texture": "#lollipop"},
+				"south": {"uv": [0, 7, 7, 14], "texture": "#lollipop"},
+				"west": {"uv": [7, 7, 8, 14], "texture": "#lollipop"},
+				"up": {"uv": [15, 1, 8, 0], "texture": "#lollipop"},
+				"down": {"uv": [15, 1, 8, 2], "texture": "#lollipop"}
 			}
 		}
 	],

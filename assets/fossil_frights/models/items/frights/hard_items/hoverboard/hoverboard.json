@@ -3,23 +3,22 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"1": "fossil_frights:items/frights/hard_items/hoverboard/hoverboard",
-		"particle": "fossil_frights:items/frights/hard_items/hoverboard/hoverboard",
-		"emissive": "fossil_frights:items/frights/hard_items/hoverboard/hoverboard_emissive"
+		"hoverboard": "fossil_frights:items/frights/hard_items/hoverboard/hoverboard",
+		"hoverboard_emissive": "fossil_frights:items/frights/hard_items/hoverboard/hoverboard_emissive",
+		"particle": "#hoverboard"
 	},
 	"elements": [
 		{
 			"name": "board",
 			"from": [2, 8, -5],
 			"to": [14, 11, 23],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 9, 0]},
 			"faces": {
-				"north": {"uv": [0, 8, 3, 8.75], "texture": "#1"},
-				"east": {"uv": [8.5, 2, 15.5, 2.75], "texture": "#1"},
-				"south": {"uv": [0, 8, 3, 8.75], "texture": "#1"},
-				"west": {"uv": [8.5, 2, 15.5, 2.75], "texture": "#1"},
-				"up": {"uv": [3, 7, 0, 0], "texture": "#1"},
-				"down": {"uv": [6, 0, 3, 7], "texture": "#1"}
+				"north": {"uv": [0, 8, 3, 8.75], "texture": "#hoverboard"},
+				"east": {"uv": [8.5, 2, 15.5, 2.75], "texture": "#hoverboard"},
+				"south": {"uv": [0, 8, 3, 8.75], "texture": "#hoverboard"},
+				"west": {"uv": [8.5, 2, 15.5, 2.75], "texture": "#hoverboard"},
+				"up": {"uv": [3, 7, 0, 0], "texture": "#hoverboard"},
+				"down": {"uv": [6, 0, 3, 7], "texture": "#hoverboard"}
 			}
 		},
 		{
@@ -28,14 +27,13 @@
 			"to": [14, 11, 23],
 			"shade_direction_override": "up",
 			"light_emission": 15,
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 9, 0]},
 			"faces": {
-				"north": {"uv": [0, 8, 3, 8.75], "texture": "#emissive", "tintindex": 0},
-				"east": {"uv": [8.5, 2, 15.5, 2.75], "texture": "#emissive", "tintindex": 0},
-				"south": {"uv": [0, 8, 3, 8.75], "texture": "#emissive", "tintindex": 0},
-				"west": {"uv": [8.5, 2, 15.5, 2.75], "texture": "#emissive", "tintindex": 0},
-				"up": {"uv": [3, 7, 0, 0], "texture": "#emissive", "tintindex": 0},
-				"down": {"uv": [6, 0, 3, 7], "texture": "#emissive", "tintindex": 0}
+				"north": {"uv": [0, 8, 3, 8.75], "texture": "#hoverboard_emissive", "tintindex": 0},
+				"east": {"uv": [8.5, 2, 15.5, 2.75], "texture": "#hoverboard_emissive", "tintindex": 0},
+				"south": {"uv": [0, 8, 3, 8.75], "texture": "#hoverboard_emissive", "tintindex": 0},
+				"west": {"uv": [8.5, 2, 15.5, 2.75], "texture": "#hoverboard_emissive", "tintindex": 0},
+				"up": {"uv": [3, 7, 0, 0], "texture": "#hoverboard_emissive", "tintindex": 0},
+				"down": {"uv": [6, 0, 3, 7], "texture": "#hoverboard_emissive", "tintindex": 0}
 			}
 		},
 		{
@@ -43,10 +41,9 @@
 			"to": [13, 8, 22],
 			"shade_direction_override": "up",
 			"light_emission": 15,
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 6, 0]},
 			"faces": {
-				"east": {"uv": [8.5, 0, 15, 1], "texture": "#emissive", "tintindex": 0},
-				"west": {"uv": [8.5, 0, 15, 1], "texture": "#emissive", "tintindex": 0}
+				"east": {"uv": [8.5, 0, 15, 1], "texture": "#hoverboard_emissive", "tintindex": 0},
+				"west": {"uv": [8.5, 0, 15, 1], "texture": "#hoverboard_emissive", "tintindex": 0}
 			}
 		},
 		{
@@ -54,10 +51,9 @@
 			"to": [13, 8, -4],
 			"shade_direction_override": "up",
 			"light_emission": 15,
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 6, 0]},
 			"faces": {
-				"north": {"uv": [0, 7, 2.5, 8], "texture": "#emissive", "tintindex": 0},
-				"south": {"uv": [0, 7, 2.5, 8], "texture": "#emissive", "tintindex": 0}
+				"north": {"uv": [0, 7, 2.5, 8], "texture": "#hoverboard_emissive", "tintindex": 0},
+				"south": {"uv": [0, 7, 2.5, 8], "texture": "#hoverboard_emissive", "tintindex": 0}
 			}
 		},
 		{
@@ -65,10 +61,9 @@
 			"to": [3, 8, 22],
 			"shade_direction_override": "up",
 			"light_emission": 15,
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 6, 0]},
 			"faces": {
-				"east": {"uv": [8.5, 0, 15, 1], "texture": "#emissive", "tintindex": 0},
-				"west": {"uv": [8.5, 0, 15, 1], "texture": "#emissive", "tintindex": 0}
+				"east": {"uv": [8.5, 0, 15, 1], "texture": "#hoverboard_emissive", "tintindex": 0},
+				"west": {"uv": [8.5, 0, 15, 1], "texture": "#hoverboard_emissive", "tintindex": 0}
 			}
 		},
 		{
@@ -76,10 +71,9 @@
 			"to": [13, 8, 22],
 			"shade_direction_override": "up",
 			"light_emission": 15,
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 6, 0]},
 			"faces": {
-				"north": {"uv": [0, 7, 2.5, 8], "texture": "#emissive", "tintindex": 0},
-				"south": {"uv": [0, 7, 2.5, 8], "texture": "#emissive", "tintindex": 0}
+				"north": {"uv": [0, 7, 2.5, 8], "texture": "#hoverboard_emissive", "tintindex": 0},
+				"south": {"uv": [0, 7, 2.5, 8], "texture": "#hoverboard_emissive", "tintindex": 0}
 			}
 		}
 	],

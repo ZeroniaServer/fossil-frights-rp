@@ -3,36 +3,34 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "fossil_frights:items/heists/loot/ghast_plushie",
-		"particle": "fossil_frights:items/heists/loot/ghast_plushie"
+		"ghast_plushie": "fossil_frights:items/heists/loot/ghast_plushie",
+		"particle": "#ghast_plushie"
 	},
 	"elements": [
 		{
 			"name": "body",
 			"from": [3, 10, 3],
 			"to": [13, 20, 13],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
-				"north": {"uv": [4.5, 4.5, 7.5, 7.5], "texture": "#0"},
-				"east": {"uv": [0.25, 4.25, 3.75, 7.75], "texture": "#0"},
-				"south": {"uv": [12.5, 4.5, 15.5, 7.5], "texture": "#0"},
-				"west": {"uv": [3.5, 4.5, 0.5, 7.5], "texture": "#0"},
-				"up": {"uv": [7.5, 3.5, 4.5, 0.5], "texture": "#0"},
-				"down": {"uv": [11.5, 0.5, 8.5, 3.5], "texture": "#0"}
+				"north": {"uv": [4.5, 4.5, 7.5, 7.5], "texture": "#ghast_plushie"},
+				"east": {"uv": [0.25, 4.25, 3.75, 7.75], "texture": "#ghast_plushie"},
+				"south": {"uv": [12.5, 4.5, 15.5, 7.5], "texture": "#ghast_plushie"},
+				"west": {"uv": [3.5, 4.5, 0.5, 7.5], "texture": "#ghast_plushie"},
+				"up": {"uv": [7.5, 3.5, 4.5, 0.5], "texture": "#ghast_plushie"},
+				"down": {"uv": [11.5, 0.5, 8.5, 3.5], "texture": "#ghast_plushie"}
 			}
 		},
 		{
 			"name": "inner_body",
 			"from": [3.5, 10.5, 3.5],
 			"to": [12.5, 19.5, 12.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
-				"north": {"uv": [4.75, 12, 7.25, 14.5], "texture": "#0"},
-				"east": {"uv": [2.25, 12, 4.75, 14.5], "texture": "#0"},
-				"south": {"uv": [9.75, 12, 12.25, 14.5], "texture": "#0"},
-				"west": {"uv": [7.25, 12, 9.75, 14.5], "texture": "#0"},
-				"up": {"uv": [7.25, 12, 4.75, 9.5], "texture": "#0"},
-				"down": {"uv": [9.75, 9.5, 7.25, 12], "texture": "#0"}
+				"north": {"uv": [4.75, 12, 7.25, 14.5], "texture": "#ghast_plushie"},
+				"east": {"uv": [2.25, 12, 4.75, 14.5], "texture": "#ghast_plushie"},
+				"south": {"uv": [9.75, 12, 12.25, 14.5], "texture": "#ghast_plushie"},
+				"west": {"uv": [7.25, 12, 9.75, 14.5], "texture": "#ghast_plushie"},
+				"up": {"uv": [7.25, 12, 4.75, 9.5], "texture": "#ghast_plushie"},
+				"down": {"uv": [9.75, 9.5, 7.25, 12], "texture": "#ghast_plushie"}
 			}
 		},
 		{
@@ -41,11 +39,11 @@
 			"to": [11.75, 12, 7.6],
 			"rotation": {"angle": -12.5, "axis": "x", "origin": [17, 4, 11.6]},
 			"faces": {
-				"north": {"uv": [0.5, 0.5, 1, 2], "texture": "#0"},
-				"east": {"uv": [0, 0.5, 0.5, 2], "texture": "#0"},
-				"south": {"uv": [1.5, 0.5, 2, 2], "texture": "#0"},
-				"west": {"uv": [1, 0.5, 1.5, 2], "texture": "#0"},
-				"down": {"uv": [1.5, 0, 1, 0.5], "texture": "#0"}
+				"north": {"uv": [0.5, 0.5, 1, 2], "texture": "#ghast_plushie"},
+				"east": {"uv": [0, 0.5, 0.5, 2], "texture": "#ghast_plushie"},
+				"south": {"uv": [1.5, 0.5, 2, 2], "texture": "#ghast_plushie"},
+				"west": {"uv": [1, 0.5, 1.5, 2], "texture": "#ghast_plushie"},
+				"down": {"uv": [1.5, 0, 1, 0.5], "texture": "#ghast_plushie"}
 			}
 		},
 		{
@@ -54,11 +52,11 @@
 			"to": [12.25, 10.5, 12],
 			"rotation": {"angle": -10, "axis": "x", "origin": [5, 2.5, 11]},
 			"faces": {
-				"north": {"uv": [0.5, 0.5, 1, 1.75], "texture": "#0"},
-				"east": {"uv": [0, 0.5, 0.5, 1.75], "texture": "#0"},
-				"south": {"uv": [1.5, 0.5, 2, 1.75], "texture": "#0"},
-				"west": {"uv": [1, 0.5, 1.5, 1.75], "texture": "#0"},
-				"down": {"uv": [1.5, 0, 1, 0.5], "texture": "#0"}
+				"north": {"uv": [0.5, 0.5, 1, 1.75], "texture": "#ghast_plushie"},
+				"east": {"uv": [0, 0.5, 0.5, 1.75], "texture": "#ghast_plushie"},
+				"south": {"uv": [1.5, 0.5, 2, 1.75], "texture": "#ghast_plushie"},
+				"west": {"uv": [1, 0.5, 1.5, 1.75], "texture": "#ghast_plushie"},
+				"down": {"uv": [1.5, 0, 1, 0.5], "texture": "#ghast_plushie"}
 			}
 		},
 		{
@@ -67,11 +65,11 @@
 			"to": [9.25, 11, 10],
 			"rotation": {"angle": -15, "axis": "x", "origin": [7, 3, 9]},
 			"faces": {
-				"north": {"uv": [0.5, 0.5, 1, 1.75], "texture": "#0"},
-				"east": {"uv": [0, 0.5, 0.5, 1.75], "texture": "#0"},
-				"south": {"uv": [1.5, 0.5, 2, 1.75], "texture": "#0"},
-				"west": {"uv": [1, 0.5, 1.5, 1.75], "texture": "#0"},
-				"down": {"uv": [1.5, 0, 1, 0.5], "texture": "#0"}
+				"north": {"uv": [0.5, 0.5, 1, 1.75], "texture": "#ghast_plushie"},
+				"east": {"uv": [0, 0.5, 0.5, 1.75], "texture": "#ghast_plushie"},
+				"south": {"uv": [1.5, 0.5, 2, 1.75], "texture": "#ghast_plushie"},
+				"west": {"uv": [1, 0.5, 1.5, 1.75], "texture": "#ghast_plushie"},
+				"down": {"uv": [1.5, 0, 1, 0.5], "texture": "#ghast_plushie"}
 			}
 		},
 		{
@@ -80,11 +78,11 @@
 			"to": [6.25, 11, 9],
 			"rotation": {"angle": -12.5, "axis": "x", "origin": [9, 3, 8]},
 			"faces": {
-				"north": {"uv": [0.5, 0.5, 1, 2.25], "texture": "#0"},
-				"east": {"uv": [0, 0.5, 0.5, 2.25], "texture": "#0"},
-				"south": {"uv": [1.5, 0.5, 2, 2.25], "texture": "#0"},
-				"west": {"uv": [1, 0.5, 1.5, 2.25], "texture": "#0"},
-				"down": {"uv": [1.5, 0, 1, 0.5], "texture": "#0"}
+				"north": {"uv": [0.5, 0.5, 1, 2.25], "texture": "#ghast_plushie"},
+				"east": {"uv": [0, 0.5, 0.5, 2.25], "texture": "#ghast_plushie"},
+				"south": {"uv": [1.5, 0.5, 2, 2.25], "texture": "#ghast_plushie"},
+				"west": {"uv": [1, 0.5, 1.5, 2.25], "texture": "#ghast_plushie"},
+				"down": {"uv": [1.5, 0, 1, 0.5], "texture": "#ghast_plushie"}
 			}
 		},
 		{
@@ -93,11 +91,11 @@
 			"to": [6.75, 10, 13],
 			"rotation": {"angle": -10, "axis": "x", "origin": [12, 2, 7]},
 			"faces": {
-				"north": {"uv": [0.5, 0.5, 1, 1.75], "texture": "#0"},
-				"east": {"uv": [0, 0.5, 0.5, 1.75], "texture": "#0"},
-				"south": {"uv": [1.5, 0.5, 2, 1.75], "texture": "#0"},
-				"west": {"uv": [1, 0.5, 1.5, 1.75], "texture": "#0"},
-				"down": {"uv": [1.5, 0, 1, 0.5], "texture": "#0"}
+				"north": {"uv": [0.5, 0.5, 1, 1.75], "texture": "#ghast_plushie"},
+				"east": {"uv": [0, 0.5, 0.5, 1.75], "texture": "#ghast_plushie"},
+				"south": {"uv": [1.5, 0.5, 2, 1.75], "texture": "#ghast_plushie"},
+				"west": {"uv": [1, 0.5, 1.5, 1.75], "texture": "#ghast_plushie"},
+				"down": {"uv": [1.5, 0, 1, 0.5], "texture": "#ghast_plushie"}
 			}
 		}
 	],

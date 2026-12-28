@@ -3,22 +3,21 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fossil_frights:items/frights/medium_items/instant_coffee",
-		"particle": "fossil_frights:items/frights/medium_items/instant_coffee"
+		"instant_coffee": "fossil_frights:items/frights/medium_items/instant_coffee",
+		"particle": "#instant_coffee"
 	},
 	"elements": [
 		{
 			"name": "instant",
 			"from": [5, 0, 5],
 			"to": [11, 12, 11],
-			"rotation": {"angle": 0, "axis": "y", "origin": [6, 0, 8]},
 			"faces": {
-				"north": {"uv": [0, 0, 3, 6], "texture": "#0"},
-				"east": {"uv": [3, 0, 6, 6], "texture": "#0"},
-				"south": {"uv": [0, 6, 3, 12], "texture": "#0"},
-				"west": {"uv": [6, 0, 9, 6], "texture": "#0"},
-				"up": {"uv": [6, 13.5, 3, 10.5], "texture": "#0"},
-				"down": {"uv": [13.5, 4.5, 10.5, 7.5], "texture": "#0"}
+				"north": {"uv": [0, 0, 3, 6], "texture": "#instant_coffee"},
+				"east": {"uv": [3, 0, 6, 6], "texture": "#instant_coffee"},
+				"south": {"uv": [0, 6, 3, 12], "texture": "#instant_coffee"},
+				"west": {"uv": [6, 0, 9, 6], "texture": "#instant_coffee"},
+				"up": {"uv": [6, 13.5, 3, 10.5], "texture": "#instant_coffee"},
+				"down": {"uv": [13.5, 4.5, 10.5, 7.5], "texture": "#instant_coffee"}
 			}
 		}
 	],

@@ -4,48 +4,45 @@
 	"texture_size": [64, 64],
 	"gui_light": "front",
 	"textures": {
-		"0": "fossil_frights:items/heists/gear/guards/ice_cannon",
-		"particle": "fossil_frights:items/heists/gear/guards/ice_cannon"
+		"ice_cannon": "fossil_frights:items/heists/gear/guards/ice_cannon",
+		"particle": "#ice_cannon"
 	},
 	"elements": [
 		{
 			"name": "base",
 			"from": [3, -1, 3],
 			"to": [13, 1, 13],
-			"rotation": {"angle": 0, "axis": "y", "origin": [9, 0, 8]},
 			"faces": {
-				"north": {"uv": [0, 6, 2.5, 6.5], "texture": "#0"},
-				"east": {"uv": [2.5, 6, 5, 6.5], "texture": "#0"},
-				"south": {"uv": [5, 6, 7.5, 6.5], "texture": "#0"},
-				"west": {"uv": [6.25, 0, 8.75, 0.5], "texture": "#0"},
-				"up": {"uv": [2.5, 2.5, 0, 0], "texture": "#0"},
-				"down": {"uv": [2.5, 2.5, 0, 5], "texture": "#0", "cullface": "down"}
+				"north": {"uv": [0, 6, 2.5, 6.5], "texture": "#ice_cannon"},
+				"east": {"uv": [2.5, 6, 5, 6.5], "texture": "#ice_cannon"},
+				"south": {"uv": [5, 6, 7.5, 6.5], "texture": "#ice_cannon"},
+				"west": {"uv": [6.25, 0, 8.75, 0.5], "texture": "#ice_cannon"},
+				"up": {"uv": [2.5, 2.5, 0, 0], "texture": "#ice_cannon"},
+				"down": {"uv": [2.5, 2.5, 0, 5], "texture": "#ice_cannon", "cullface": "down"}
 			}
 		},
 		{
 			"name": "brace1",
 			"from": [5, 1, 4],
 			"to": [11, 5, 5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [4, 1, 8]},
 			"faces": {
-				"north": {"uv": [4.75, 5, 6.25, 6], "texture": "#0"},
-				"east": {"uv": [1.75, 6.75, 2, 7.75], "texture": "#0"},
-				"south": {"uv": [4.75, 5, 6.25, 6], "texture": "#0"},
-				"west": {"uv": [2, 6.75, 2.25, 7.75], "texture": "#0"},
-				"up": {"uv": [2.5, 6.75, 1, 6.5], "texture": "#0"}
+				"north": {"uv": [4.75, 5, 6.25, 6], "texture": "#ice_cannon"},
+				"east": {"uv": [1.75, 6.75, 2, 7.75], "texture": "#ice_cannon"},
+				"south": {"uv": [4.75, 5, 6.25, 6], "texture": "#ice_cannon"},
+				"west": {"uv": [2, 6.75, 2.25, 7.75], "texture": "#ice_cannon"},
+				"up": {"uv": [2.5, 6.75, 1, 6.5], "texture": "#ice_cannon"}
 			}
 		},
 		{
 			"name": "brace2",
 			"from": [5, 1, 11],
 			"to": [11, 5, 12],
-			"rotation": {"angle": 0, "axis": "y", "origin": [4, 1, 15]},
 			"faces": {
-				"north": {"uv": [4.75, 5, 6.25, 6], "texture": "#0"},
-				"east": {"uv": [6.75, 2, 7, 3], "texture": "#0"},
-				"south": {"uv": [4.75, 5, 6.25, 6], "texture": "#0"},
-				"west": {"uv": [2.25, 6.75, 2.5, 7.75], "texture": "#0"},
-				"up": {"uv": [5.5, 6.75, 4, 6.5], "texture": "#0"}
+				"north": {"uv": [4.75, 5, 6.25, 6], "texture": "#ice_cannon"},
+				"east": {"uv": [6.75, 2, 7, 3], "texture": "#ice_cannon"},
+				"south": {"uv": [4.75, 5, 6.25, 6], "texture": "#ice_cannon"},
+				"west": {"uv": [2.25, 6.75, 2.5, 7.75], "texture": "#ice_cannon"},
+				"up": {"uv": [5.5, 6.75, 4, 6.5], "texture": "#ice_cannon"}
 			}
 		},
 		{
@@ -54,12 +51,12 @@
 			"to": [14, 7.5, 11],
 			"rotation": {"angle": -2.5, "axis": "z", "origin": [5, 1.5, 9]},
 			"faces": {
-				"north": {"uv": [2.5, 3, 4.75, 4.5], "texture": "#0"},
-				"east": {"uv": [4.75, 0, 6.25, 1.5], "texture": "#0"},
-				"south": {"uv": [4.75, 3, 2.5, 4.5], "texture": "#0"},
-				"west": {"uv": [4.75, 1.5, 6.25, 3], "texture": "#0"},
-				"up": {"uv": [4.75, 4.5, 2.5, 3], "texture": "#0"},
-				"down": {"uv": [4.75, 3, 2.5, 4.5], "texture": "#0"}
+				"north": {"uv": [2.5, 3, 4.75, 4.5], "texture": "#ice_cannon"},
+				"east": {"uv": [4.75, 0, 6.25, 1.5], "texture": "#ice_cannon"},
+				"south": {"uv": [4.75, 3, 2.5, 4.5], "texture": "#ice_cannon"},
+				"west": {"uv": [4.75, 1.5, 6.25, 3], "texture": "#ice_cannon"},
+				"up": {"uv": [4.75, 4.5, 2.5, 3], "texture": "#ice_cannon"},
+				"down": {"uv": [4.75, 3, 2.5, 4.5], "texture": "#ice_cannon"}
 			}
 		},
 		{
@@ -68,11 +65,11 @@
 			"to": [16, 7.5, 11],
 			"rotation": {"angle": -2.5, "axis": "z", "origin": [5, 1.5, 9]},
 			"faces": {
-				"north": {"uv": [6.25, 0.5, 6.75, 2], "texture": "#0"},
-				"east": {"uv": [6.75, 0.5, 7, 2], "texture": "#0"},
-				"south": {"uv": [6.25, 2, 6.75, 3.5], "texture": "#0"},
-				"up": {"uv": [7.25, 3.75, 6.75, 3.5], "texture": "#0"},
-				"down": {"uv": [7.25, 3.75, 6.75, 4], "texture": "#0"}
+				"north": {"uv": [6.25, 0.5, 6.75, 2], "texture": "#ice_cannon"},
+				"east": {"uv": [6.75, 0.5, 7, 2], "texture": "#ice_cannon"},
+				"south": {"uv": [6.25, 2, 6.75, 3.5], "texture": "#ice_cannon"},
+				"up": {"uv": [7.25, 3.75, 6.75, 3.5], "texture": "#ice_cannon"},
+				"down": {"uv": [7.25, 3.75, 6.75, 4], "texture": "#ice_cannon"}
 			}
 		},
 		{
@@ -81,9 +78,9 @@
 			"to": [16, 2.5, 10],
 			"rotation": {"angle": -2.5, "axis": "z", "origin": [5, 1.5, 9]},
 			"faces": {
-				"east": {"uv": [2.5, 6.75, 3.5, 7], "texture": "#0"},
-				"up": {"uv": [2, 6, 1.5, 5], "texture": "#0"},
-				"down": {"uv": [2.5, 5, 2, 6], "texture": "#0"}
+				"east": {"uv": [2.5, 6.75, 3.5, 7], "texture": "#ice_cannon"},
+				"up": {"uv": [2, 6, 1.5, 5], "texture": "#ice_cannon"},
+				"down": {"uv": [2.5, 5, 2, 6], "texture": "#ice_cannon"}
 			}
 		},
 		{
@@ -92,9 +89,9 @@
 			"to": [16, 7.5, 10],
 			"rotation": {"angle": -2.5, "axis": "z", "origin": [5, 1.5, 9]},
 			"faces": {
-				"east": {"uv": [6.75, 3.25, 7.75, 3.5], "texture": "#0"},
-				"up": {"uv": [6.75, 6, 6.25, 5], "texture": "#0"},
-				"down": {"uv": [1, 6.5, 0.5, 7.5], "texture": "#0"}
+				"east": {"uv": [6.75, 3.25, 7.75, 3.5], "texture": "#ice_cannon"},
+				"up": {"uv": [6.75, 6, 6.25, 5], "texture": "#ice_cannon"},
+				"down": {"uv": [1, 6.5, 0.5, 7.5], "texture": "#ice_cannon"}
 			}
 		},
 		{
@@ -103,11 +100,11 @@
 			"to": [16, 7.5, 6],
 			"rotation": {"angle": -2.5, "axis": "z", "origin": [5, 1.5, 4]},
 			"faces": {
-				"north": {"uv": [6.25, 3.5, 6.75, 5], "texture": "#0"},
-				"east": {"uv": [1.25, 6.75, 1.5, 8.25], "texture": "#0"},
-				"south": {"uv": [0, 6.5, 0.5, 8], "texture": "#0"},
-				"up": {"uv": [7.25, 4.25, 6.75, 4], "texture": "#0"},
-				"down": {"uv": [7.25, 4.25, 6.75, 4.5], "texture": "#0"}
+				"north": {"uv": [6.25, 3.5, 6.75, 5], "texture": "#ice_cannon"},
+				"east": {"uv": [1.25, 6.75, 1.5, 8.25], "texture": "#ice_cannon"},
+				"south": {"uv": [0, 6.5, 0.5, 8], "texture": "#ice_cannon"},
+				"up": {"uv": [7.25, 4.25, 6.75, 4], "texture": "#ice_cannon"},
+				"down": {"uv": [7.25, 4.25, 6.75, 4.5], "texture": "#ice_cannon"}
 			}
 		},
 		{
@@ -116,11 +113,11 @@
 			"to": [5, 6.5, 10],
 			"rotation": {"angle": -2.5, "axis": "z", "origin": [11, 1.5, 9]},
 			"faces": {
-				"north": {"uv": [0, 12.25, 1, 13], "rotation": 90, "texture": "#0"},
-				"south": {"uv": [0, 12.25, 1, 13], "rotation": 270, "texture": "#0"},
-				"west": {"uv": [1, 11, 0, 10], "rotation": 270, "texture": "#0"},
-				"up": {"uv": [0, 12.25, 1, 13], "rotation": 270, "texture": "#0"},
-				"down": {"uv": [0, 12.25, 1, 13], "rotation": 270, "texture": "#0"}
+				"north": {"uv": [0, 12.25, 1, 13], "rotation": 90, "texture": "#ice_cannon"},
+				"south": {"uv": [0, 12.25, 1, 13], "rotation": 270, "texture": "#ice_cannon"},
+				"west": {"uv": [1, 11, 0, 10], "rotation": 270, "texture": "#ice_cannon"},
+				"up": {"uv": [0, 12.25, 1, 13], "rotation": 270, "texture": "#ice_cannon"},
+				"down": {"uv": [0, 12.25, 1, 13], "rotation": 270, "texture": "#ice_cannon"}
 			}
 		},
 		{
@@ -129,11 +126,11 @@
 			"to": [5.2, 6.3, 9.8],
 			"rotation": {"angle": -2.5, "axis": "z", "origin": [11, 1.5, 9]},
 			"faces": {
-				"north": {"uv": [1, 12.25, 2, 13], "rotation": 90, "texture": "#0"},
-				"south": {"uv": [1, 12.25, 2, 13], "rotation": 270, "texture": "#0"},
-				"west": {"uv": [2, 11, 1, 10], "rotation": 270, "texture": "#0"},
-				"up": {"uv": [1, 12.25, 2, 13], "rotation": 270, "texture": "#0"},
-				"down": {"uv": [1, 12.25, 2, 13], "rotation": 270, "texture": "#0"}
+				"north": {"uv": [1, 12.25, 2, 13], "rotation": 90, "texture": "#ice_cannon"},
+				"south": {"uv": [1, 12.25, 2, 13], "rotation": 270, "texture": "#ice_cannon"},
+				"west": {"uv": [2, 11, 1, 10], "rotation": 270, "texture": "#ice_cannon"},
+				"up": {"uv": [1, 12.25, 2, 13], "rotation": 270, "texture": "#ice_cannon"},
+				"down": {"uv": [1, 12.25, 2, 13], "rotation": 270, "texture": "#ice_cannon"}
 			}
 		}
 	],

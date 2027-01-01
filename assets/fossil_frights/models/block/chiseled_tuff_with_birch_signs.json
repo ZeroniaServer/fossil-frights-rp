@@ -2,7 +2,7 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"parent": "block/block",
-  "ambientocclusion": false,
+	"ambientocclusion": false,
 	"textures": {
 		"end": "block/chiseled_tuff_top",
 		"side": "block/chiseled_tuff",
@@ -26,7 +26,6 @@
 			"name": "south",
 			"from": [0, 4.33333, 16.3333],
 			"to": [16, 12.33333, 17.66664],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [0, 8, 12, 14], "texture": "#all", "cullface": "south"},
 				"east": {"uv": [12, 1, 13, 7], "texture": "#all", "cullface": "south"},
@@ -40,7 +39,6 @@
 			"name": "west",
 			"from": [-1.66664, 4.33333, 0],
 			"to": [-0.3333, 12.33333, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [12, 8, 13, 14], "texture": "#all", "cullface": "west"},
 				"east": {"uv": [0, 8, 12, 14], "texture": "#all", "cullface": "west"},
@@ -54,7 +52,6 @@
 			"name": "north",
 			"from": [0, 4.33333, -1.66664],
 			"to": [16, 12.33333, -0.3333],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [0, 1, 12, 7], "texture": "#all", "cullface": "north"},
 				"east": {"uv": [12, 8, 13, 14], "texture": "#all", "cullface": "north"},
@@ -68,7 +65,6 @@
 			"name": "east",
 			"from": [16.3333, 4.33333, 0],
 			"to": [17.66664, 12.33333, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [12, 1, 13, 7], "texture": "#all", "cullface": "east"},
 				"east": {"uv": [0, 1, 12, 7], "texture": "#all", "cullface": "east"},

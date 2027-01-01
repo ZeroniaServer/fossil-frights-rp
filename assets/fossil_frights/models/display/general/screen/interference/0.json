@@ -1,0 +1,6 @@
+{
+	"parent": "fossil_frights:display/general/screen/scan_lines",
+	"textures": {
+		"image": "fossil_frights:display/general/screen/interference/0"
+	}
+}

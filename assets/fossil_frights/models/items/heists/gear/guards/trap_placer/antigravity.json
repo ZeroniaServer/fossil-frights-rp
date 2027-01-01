@@ -1,0 +1,7 @@
+{
+	"parent": "fossil_frights:items/heists/gear/guards/trap_placer/template",
+	"textures": {
+		"trap_placer": "fossil_frights:items/heists/gear/guards/trap_placer/trap_antigravity",
+		"trap_placer_emissive": "fossil_frights:items/heists/gear/guards/trap_placer/trap_antigravity_emissive"
+	}
+}

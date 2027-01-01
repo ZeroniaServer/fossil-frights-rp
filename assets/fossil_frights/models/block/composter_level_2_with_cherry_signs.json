@@ -71,7 +71,6 @@
 			"name": "south",
 			"from": [0, 4.33333, 16.3333],
 			"to": [16, 12.33333, 17.66664],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [0, 8, 12, 14], "texture": "#sign", "cullface": "south"},
 				"east": {"uv": [12, 1, 13, 7], "texture": "#sign", "cullface": "south"},
@@ -85,7 +84,6 @@
 			"name": "west",
 			"from": [-1.66664, 4.33333, 0],
 			"to": [-0.3333, 12.33333, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [12, 8, 13, 14], "texture": "#sign", "cullface": "west"},
 				"east": {"uv": [0, 8, 12, 14], "texture": "#sign", "cullface": "west"},
@@ -99,7 +97,6 @@
 			"name": "north",
 			"from": [0, 4.33333, -1.66664],
 			"to": [16, 12.33333, -0.3333],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [0, 1, 12, 7], "texture": "#sign", "cullface": "north"},
 				"east": {"uv": [12, 8, 13, 14], "texture": "#sign", "cullface": "north"},
@@ -113,7 +110,6 @@
 			"name": "east",
 			"from": [16.3333, 4.33333, 0],
 			"to": [17.66664, 12.33333, 16],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [12, 1, 13, 7], "texture": "#sign", "cullface": "east"},
 				"east": {"uv": [0, 1, 12, 7], "texture": "#sign", "cullface": "east"},

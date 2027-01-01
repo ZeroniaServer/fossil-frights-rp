@@ -2,21 +2,20 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "fossil_frights:items/misc/rock",
-		"particle": "fossil_frights:items/misc/rock_particles"
+		"rock": "fossil_frights:items/misc/rock",
+		"particle": "#rock"
 	},
 	"elements": [
 		{
 			"from": [4, 4, 4],
 			"to": [12, 12, 12],
-			"rotation": {"angle": 0, "axis": "y", "origin": [4, 4, 4]},
 			"faces": {
-				"north": {"uv": [4, 4, 8, 8], "texture": "#0"},
-				"east": {"uv": [0, 4, 4, 8], "texture": "#0"},
-				"south": {"uv": [12, 4, 16, 8], "texture": "#0"},
-				"west": {"uv": [8, 4, 12, 8], "texture": "#0"},
-				"up": {"uv": [4, 0, 8, 4], "rotation": 180, "texture": "#0"},
-				"down": {"uv": [8, 0, 12, 4], "texture": "#0"}
+				"north": {"uv": [4, 4, 8, 8], "texture": "#rock"},
+				"east": {"uv": [0, 4, 4, 8], "texture": "#rock"},
+				"south": {"uv": [12, 4, 16, 8], "texture": "#rock"},
+				"west": {"uv": [8, 4, 12, 8], "texture": "#rock"},
+				"up": {"uv": [4, 0, 8, 4], "rotation": 180, "texture": "#rock"},
+				"down": {"uv": [8, 0, 12, 4], "texture": "#rock"}
 			}
 		}
 	],

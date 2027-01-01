@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fossil_frights:items/frights/medium_items/dry_ice",
-		"particle": "fossil_frights:items/frights/medium_items/dry_ice"
+		"dry_ice": "fossil_frights:items/frights/medium_items/dry_ice",
+		"particle": "#dry_ice"
 	},
 	"elements": [
 		{
@@ -12,38 +12,36 @@
 			"to": [13, 4, 14],
 			"rotation": {"angle": -35, "axis": "y", "origin": [9, 2, 4]},
 			"faces": {
-				"north": {"uv": [4, 2, 6, 3], "texture": "#0"},
-				"east": {"uv": [4, 0, 8.5, 1], "texture": "#0"},
-				"south": {"uv": [4, 3, 6, 4], "texture": "#0"},
-				"west": {"uv": [4, 1, 8.5, 2], "texture": "#0"},
-				"up": {"uv": [2, 4.5, 0, 0], "texture": "#0"},
-				"down": {"uv": [4, 0, 2, 4.5], "texture": "#0"}
+				"north": {"uv": [4, 2, 6, 3], "texture": "#dry_ice"},
+				"east": {"uv": [4, 0, 8.5, 1], "texture": "#dry_ice"},
+				"south": {"uv": [4, 3, 6, 4], "texture": "#dry_ice"},
+				"west": {"uv": [4, 1, 8.5, 2], "texture": "#dry_ice"},
+				"up": {"uv": [2, 4.5, 0, 0], "texture": "#dry_ice"},
+				"down": {"uv": [4, 0, 2, 4.5], "texture": "#dry_ice"}
 			}
 		},
 		{
 			"from": [9, 0, 4],
 			"to": [13, 2, 12],
-			"rotation": {"angle": 0, "axis": "y", "origin": [9, 0, 4]},
 			"faces": {
-				"north": {"uv": [4, 2, 6, 3], "texture": "#0"},
-				"east": {"uv": [4, 0, 8.5, 1], "texture": "#0"},
-				"south": {"uv": [4, 3, 6, 4], "texture": "#0"},
-				"west": {"uv": [4, 1, 8.5, 2], "texture": "#0"},
-				"up": {"uv": [2, 4.5, 0, 0], "texture": "#0"},
-				"down": {"uv": [4, 0, 2, 4.5], "texture": "#0"}
+				"north": {"uv": [4, 2, 6, 3], "texture": "#dry_ice"},
+				"east": {"uv": [4, 0, 8.5, 1], "texture": "#dry_ice"},
+				"south": {"uv": [4, 3, 6, 4], "texture": "#dry_ice"},
+				"west": {"uv": [4, 1, 8.5, 2], "texture": "#dry_ice"},
+				"up": {"uv": [2, 4.5, 0, 0], "texture": "#dry_ice"},
+				"down": {"uv": [4, 0, 2, 4.5], "texture": "#dry_ice"}
 			}
 		},
 		{
 			"from": [4, 0, 3],
 			"to": [8, 2, 12],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 12]},
 			"faces": {
-				"north": {"uv": [4, 3, 6, 4], "texture": "#0"},
-				"east": {"uv": [4, 1, 8.5, 2], "texture": "#0"},
-				"south": {"uv": [4, 2, 6, 3], "texture": "#0"},
-				"west": {"uv": [4, 0, 8.5, 1], "texture": "#0"},
-				"up": {"uv": [2, 4.5, 0, 0], "rotation": 180, "texture": "#0"},
-				"down": {"uv": [4, 0, 2, 4.5], "rotation": 180, "texture": "#0"}
+				"north": {"uv": [4, 3, 6, 4], "texture": "#dry_ice"},
+				"east": {"uv": [4, 1, 8.5, 2], "texture": "#dry_ice"},
+				"south": {"uv": [4, 2, 6, 3], "texture": "#dry_ice"},
+				"west": {"uv": [4, 0, 8.5, 1], "texture": "#dry_ice"},
+				"up": {"uv": [2, 4.5, 0, 0], "rotation": 180, "texture": "#dry_ice"},
+				"down": {"uv": [4, 0, 2, 4.5], "rotation": 180, "texture": "#dry_ice"}
 			}
 		}
 	],

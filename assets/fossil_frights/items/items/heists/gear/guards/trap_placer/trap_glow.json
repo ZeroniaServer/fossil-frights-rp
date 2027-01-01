@@ -14,7 +14,7 @@
     ],
     "fallback": {
       "type": "minecraft:model",
-      "model": "fossil_frights:items/heists/gear/guards/trap_placer/trap_glow"
+      "model": "fossil_frights:items/heists/gear/guards/trap_placer/glow"
     }
   }
 }

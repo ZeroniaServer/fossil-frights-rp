@@ -1,43 +1,44 @@
 {
+	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "minecraft:block/chiseled_bookshelf_empty",
-		"particle": "minecraft:block/chiseled_bookshelf_empty"
+		"empty": "minecraft:block/chiseled_bookshelf_empty",
+		"particle": "#empty"
 	},
 	"elements": [
 		{
 			"from": [0, 0, 0],
 			"to": [16, 1, 0],
 			"faces": {
-				"north": {"uv": [0, 15, 16, 16], "texture": "#0"}
+				"north": {"uv": [0, 15, 16, 16], "texture": "#empty"}
 			}
 		},
 		{
 			"from": [0, 15, 0],
 			"to": [16, 16, 0],
 			"faces": {
-				"north": {"uv": [0, 0, 16, 1], "texture": "#0"}
+				"north": {"uv": [0, 0, 16, 1], "texture": "#empty"}
 			}
 		},
 		{
 			"from": [0, 1, 0],
 			"to": [1, 15, 0],
 			"faces": {
-				"north": {"uv": [15, 1, 16, 15], "texture": "#0"}
+				"north": {"uv": [15, 1, 16, 15], "texture": "#empty"}
 			}
 		},
 		{
 			"from": [15, 1, 0],
 			"to": [16, 15, 0],
 			"faces": {
-				"north": {"uv": [0, 1, 1, 15], "texture": "#0"}
+				"north": {"uv": [0, 1, 1, 15], "texture": "#empty"}
 			}
 		},
 		{
 			"from": [1, 7, 0],
 			"to": [15, 9, 0],
 			"faces": {
-				"north": {"uv": [1, 7, 15, 9], "texture": "#0"}
+				"north": {"uv": [1, 7, 15, 9], "texture": "#empty"}
 			}
 		}
 	]

@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "fossil_frights:block/large_fern",
-		"large_fern": "fossil_frights:block/large_fern"
+		"large_fern": "fossil_frights:block/large_fern",
+		"particle": "#large_fern"
 	},
 	"elements": [
 		{

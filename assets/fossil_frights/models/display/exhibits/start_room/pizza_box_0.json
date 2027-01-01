@@ -3,53 +3,49 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "fossil_frights:display/exhibits/start_room/pizza_box",
-		"particle": "fossil_frights:display/exhibits/start_room/pizza"
+		"box": "fossil_frights:display/exhibits/start_room/pizza_box",
+		"pizza": "fossil_frights:display/exhibits/start_room/pizza",
+		"particle": "#pizza"
 	},
 	"elements": [
 		{
 			"from": [1, 0, 1],
 			"to": [15, 0, 15],
-			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 1]},
 			"faces": {
-				"up": {"uv": [3.5, 3.5, 0, 0], "texture": "#0"},
-				"down": {"uv": [3.5, 3.5, 0, 7], "texture": "#0"}
+				"up": {"uv": [3.5, 3.5, 0, 0], "texture": "#box"},
+				"down": {"uv": [3.5, 3.5, 0, 7], "texture": "#box"}
 			}
 		},
 		{
 			"from": [1, 0, 1],
 			"to": [1, 2, 15],
-			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 1]},
 			"faces": {
-				"east": {"uv": [0, 7, 3.5, 7.5], "texture": "#0"},
-				"west": {"uv": [7, 0, 10.5, 0.5], "texture": "#0"}
+				"east": {"uv": [0, 7, 3.5, 7.5], "texture": "#box"},
+				"west": {"uv": [7, 0, 10.5, 0.5], "texture": "#box"}
 			}
 		},
 		{
 			"from": [1, 0, 15],
 			"to": [15, 2, 15],
-			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 1]},
 			"faces": {
-				"north": {"uv": [7, 0.5, 10.5, 1], "texture": "#0"},
-				"south": {"uv": [7, 1, 10.5, 1.5], "texture": "#0"}
+				"north": {"uv": [7, 0.5, 10.5, 1], "texture": "#box"},
+				"south": {"uv": [7, 1, 10.5, 1.5], "texture": "#box"}
 			}
 		},
 		{
 			"from": [15, 0, 1],
 			"to": [15, 2, 15],
-			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 1]},
 			"faces": {
-				"east": {"uv": [7, 1.5, 10.5, 2], "texture": "#0"},
-				"west": {"uv": [7, 2, 10.5, 2.5], "texture": "#0"}
+				"east": {"uv": [7, 1.5, 10.5, 2], "texture": "#box"},
+				"west": {"uv": [7, 2, 10.5, 2.5], "texture": "#box"}
 			}
 		},
 		{
 			"from": [1, 0, 1],
 			"to": [15, 2, 1],
-			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 1]},
 			"faces": {
-				"north": {"uv": [7, 2.5, 10.5, 3], "texture": "#0"},
-				"south": {"uv": [7, 3, 10.5, 3.5], "texture": "#0"}
+				"north": {"uv": [7, 2.5, 10.5, 3], "texture": "#box"},
+				"south": {"uv": [7, 3, 10.5, 3.5], "texture": "#box"}
 			}
 		},
 		{
@@ -57,8 +53,8 @@
 			"to": [15, 12.5, 10.4],
 			"rotation": {"angle": -40, "axis": "x", "origin": [1, 12.5, 10.4]},
 			"faces": {
-				"up": {"uv": [7, 3.5, 3.5, 0], "texture": "#0"},
-				"down": {"uv": [7, 3.5, 3.5, 7], "texture": "#0"}
+				"up": {"uv": [7, 3.5, 3.5, 0], "texture": "#box"},
+				"down": {"uv": [7, 3.5, 3.5, 7], "texture": "#box"}
 			}
 		},
 		{
@@ -66,8 +62,8 @@
 			"to": [1, 12.5, 10.4],
 			"rotation": {"angle": -40, "axis": "x", "origin": [1, 12.5, 10.4]},
 			"faces": {
-				"east": {"uv": [3.5, 7, 7, 7.5], "texture": "#0"},
-				"west": {"uv": [7, 3.5, 10.5, 4], "texture": "#0"}
+				"east": {"uv": [3.5, 7, 7, 7.5], "texture": "#box"},
+				"west": {"uv": [7, 3.5, 10.5, 4], "texture": "#box"}
 			}
 		},
 		{
@@ -75,8 +71,8 @@
 			"to": [15, 12.5, -3.6],
 			"rotation": {"angle": -40, "axis": "x", "origin": [1, 12.5, 10.4]},
 			"faces": {
-				"north": {"uv": [7, 4, 10.5, 4.5], "texture": "#0"},
-				"south": {"uv": [7, 4.5, 10.5, 5], "texture": "#0"}
+				"north": {"uv": [7, 4, 10.5, 4.5], "texture": "#box"},
+				"south": {"uv": [7, 4.5, 10.5, 5], "texture": "#box"}
 			}
 		},
 		{
@@ -84,8 +80,8 @@
 			"to": [15, 12.5, 10.4],
 			"rotation": {"angle": -40, "axis": "x", "origin": [1, 12.5, 10.4]},
 			"faces": {
-				"east": {"uv": [7, 5, 10.5, 5.5], "texture": "#0"},
-				"west": {"uv": [7, 5.5, 10.5, 6], "texture": "#0"}
+				"east": {"uv": [7, 5, 10.5, 5.5], "texture": "#box"},
+				"west": {"uv": [7, 5.5, 10.5, 6], "texture": "#box"}
 			}
 		},
 		{
@@ -93,8 +89,8 @@
 			"to": [15, 12.5, 10.4],
 			"rotation": {"angle": -40, "axis": "x", "origin": [1, 12.5, 10.4]},
 			"faces": {
-				"north": {"uv": [7, 6, 10.5, 6.5], "texture": "#0"},
-				"south": {"uv": [7, 6.5, 10.5, 7], "texture": "#0"}
+				"north": {"uv": [7, 6, 10.5, 6.5], "texture": "#box"},
+				"south": {"uv": [7, 6.5, 10.5, 7], "texture": "#box"}
 			}
 		}
 	],

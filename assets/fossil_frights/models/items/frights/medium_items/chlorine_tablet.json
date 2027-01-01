@@ -3,21 +3,20 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fossil_frights:items/frights/medium_items/chlorine_tablet",
-		"particle": "fossil_frights:items/frights/medium_items/chlorine_tablet"
+		"chlorine_tablet": "fossil_frights:items/frights/medium_items/chlorine_tablet",
+		"particle": "#chlorine_tablet"
 	},
 	"elements": [
 		{
 			"from": [2, 0, 2],
 			"to": [14, 4, 14],
-			"rotation": {"angle": 0, "axis": "y", "origin": [12, 0, 2]},
 			"faces": {
-				"north": {"uv": [6, 0, 12, 2], "texture": "#0"},
-				"east": {"uv": [6, 0, 12, 2], "texture": "#0"},
-				"south": {"uv": [6, 0, 12, 2], "texture": "#0"},
-				"west": {"uv": [6, 0, 12, 2], "texture": "#0"},
-				"up": {"uv": [6, 6, 0, 0], "texture": "#0"},
-				"down": {"uv": [6, 6, 0, 12], "texture": "#0"}
+				"north": {"uv": [6, 0, 12, 2], "texture": "#chlorine_tablet"},
+				"east": {"uv": [6, 0, 12, 2], "texture": "#chlorine_tablet"},
+				"south": {"uv": [6, 0, 12, 2], "texture": "#chlorine_tablet"},
+				"west": {"uv": [6, 0, 12, 2], "texture": "#chlorine_tablet"},
+				"up": {"uv": [6, 6, 0, 0], "texture": "#chlorine_tablet"},
+				"down": {"uv": [6, 6, 0, 12], "texture": "#chlorine_tablet"}
 			}
 		}
 	],

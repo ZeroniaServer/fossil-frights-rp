@@ -2,8 +2,8 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "fossil_frights:display/heists/heavy_items/crab",
-		"particle": "fossil_frights:display/heists/heavy_items/crab"
+		"crab": "fossil_frights:display/heists/heavy_items/crab",
+		"particle": "#crab"
 	},
 	"elements": [
 		{
@@ -12,12 +12,12 @@
 			"to": [12.7, 7, 19],
 			"rotation": {"angle": -45, "axis": "y", "origin": [8, 1, 2.5]},
 			"faces": {
-				"north": {"uv": [5, 11.5, 3, 10], "texture": "#0"},
-				"east": {"uv": [5, 11.5, 6.25, 10], "texture": "#0"},
-				"south": {"uv": [3, 11.5, 5, 10], "texture": "#0"},
-				"west": {"uv": [1.75, 11.5, 3, 10], "texture": "#0"},
-				"up": {"uv": [5, 7.5, 3, 8.75], "texture": "#0"},
-				"down": {"uv": [5, 10, 3, 8.75], "texture": "#0"}
+				"north": {"uv": [5, 11.5, 3, 10], "texture": "#crab"},
+				"east": {"uv": [5, 11.5, 6.25, 10], "texture": "#crab"},
+				"south": {"uv": [3, 11.5, 5, 10], "texture": "#crab"},
+				"west": {"uv": [1.75, 11.5, 3, 10], "texture": "#crab"},
+				"up": {"uv": [5, 7.5, 3, 8.75], "texture": "#crab"},
+				"down": {"uv": [5, 10, 3, 8.75], "texture": "#crab"}
 			}
 		}
 	],
@@ -51,6 +51,7 @@
 		{
 			"name": "crab",
 			"origin": [8, 1, 2.5],
+			"scope": 0,
 			"color": 0,
 			"children": [0]
 		}

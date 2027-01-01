@@ -3,21 +3,20 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fossil_frights:items/frights/medium_items/soap",
-		"particle": "fossil_frights:items/frights/medium_items/soap"
+		"soap": "fossil_frights:items/frights/medium_items/soap",
+		"particle": "#soap"
 	},
 	"elements": [
 		{
 			"from": [4, 0, 3],
 			"to": [11, 4, 13],
-			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
 			"faces": {
-				"north": {"uv": [0, 7, 3.5, 9], "texture": "#0"},
-				"east": {"uv": [0, 5, 5, 7], "texture": "#0"},
-				"south": {"uv": [7, 0, 10.5, 2], "texture": "#0"},
-				"west": {"uv": [5, 5, 10, 7], "texture": "#0"},
-				"up": {"uv": [3.5, 5, 0, 0], "texture": "#0"},
-				"down": {"uv": [7, 0, 3.5, 5], "texture": "#0"}
+				"north": {"uv": [0, 7, 3.5, 9], "texture": "#soap"},
+				"east": {"uv": [0, 5, 5, 7], "texture": "#soap"},
+				"south": {"uv": [7, 0, 10.5, 2], "texture": "#soap"},
+				"west": {"uv": [5, 5, 10, 7], "texture": "#soap"},
+				"up": {"uv": [3.5, 5, 0, 0], "texture": "#soap"},
+				"down": {"uv": [7, 0, 3.5, 5], "texture": "#soap"}
 			}
 		}
 	],

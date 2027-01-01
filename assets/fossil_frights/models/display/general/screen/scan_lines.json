@@ -1,0 +1,17 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"image": "fossil_frights:display/general/screen/scan_lines",
+		"particle": "#image"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 16],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#image"}
+			}
+		}
+	]
+}

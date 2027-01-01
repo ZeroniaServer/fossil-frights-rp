@@ -3,21 +3,20 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fossil_frights:items/heists/loot/poster_tube",
-		"particle": "fossil_frights:items/heists/loot/poster_tube"
+		"poster_tube": "fossil_frights:items/heists/loot/poster_tube",
+		"particle": "#poster_tube"
 	},
 	"elements": [
 		{
 			"from": [6, 0, 6],
 			"to": [10, 32, 10],
-			"rotation": {"angle": 0, "axis": "y", "origin": [6, 0, 6]},
 			"faces": {
-				"north": {"uv": [0, 0, 2, 16], "texture": "#0"},
-				"east": {"uv": [0, 0, 2, 16], "texture": "#0"},
-				"south": {"uv": [0, 0, 2, 16], "texture": "#0"},
-				"west": {"uv": [0, 0, 2, 16], "texture": "#0"},
-				"up": {"uv": [10, 2, 8, 0], "texture": "#0"},
-				"down": {"uv": [10, 2, 8, 4], "texture": "#0"}
+				"north": {"uv": [0, 0, 2, 16], "texture": "#poster_tube"},
+				"east": {"uv": [0, 0, 2, 16], "texture": "#poster_tube"},
+				"south": {"uv": [0, 0, 2, 16], "texture": "#poster_tube"},
+				"west": {"uv": [0, 0, 2, 16], "texture": "#poster_tube"},
+				"up": {"uv": [10, 2, 8, 0], "texture": "#poster_tube"},
+				"down": {"uv": [10, 2, 8, 4], "texture": "#poster_tube"}
 			}
 		},
 		{
@@ -25,8 +24,8 @@
 			"to": [6, 21, 12],
 			"rotation": {"angle": -45, "axis": "y", "origin": [6, 16, 10]},
 			"faces": {
-				"east": {"uv": [9, 4, 8, 6], "texture": "#0"},
-				"west": {"uv": [8, 4, 9, 6], "texture": "#0"}
+				"east": {"uv": [9, 4, 8, 6], "texture": "#poster_tube"},
+				"west": {"uv": [8, 4, 9, 6], "texture": "#poster_tube"}
 			}
 		}
 	],

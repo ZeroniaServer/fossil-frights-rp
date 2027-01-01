@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"particle": "fossil_frights:items/heists/gear/thief/invisimask/paint_overlay",
-		"mask": "fossil_frights:items/heists/gear/thief/invisimask/paint_overlay"
+		"mask": "fossil_frights:items/heists/gear/thief/invisimask/paint_overlay",
+		"particle": "fossil_frights:items/heists/gear/thief/invisimask/paint_overlay"
 	},
 	"elements": [
 		{

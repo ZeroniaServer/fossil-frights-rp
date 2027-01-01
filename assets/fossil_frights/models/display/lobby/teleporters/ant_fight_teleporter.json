@@ -2,16 +2,16 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "fossil_frights:display/lobby/teleporters/ant_fight_teleporter",
-		"particle": "fossil_frights:display/lobby/teleporters/ant_fight_teleporter"
+		"icon": "fossil_frights:display/lobby/teleporters/ant_fight_teleporter",
+		"particle": "#icon"
 	},
 	"elements": [
 		{
 			"from": [0, 0, 8],
 			"to": [16, 16, 8],
 			"faces": {
-				"north": {"uv": [0, 0, 16, 16], "texture": "#0"},
-				"south": {"uv": [0, 0, 16, 16], "texture": "#0"}
+				"north": {"uv": [0, 0, 16, 16], "texture": "#icon"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#icon"}
 			}
 		}
 	],

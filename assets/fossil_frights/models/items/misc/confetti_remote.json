@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fossil_frights:items/misc/confetti_remote",
-		"particle": "fossil_frights:items/misc/confetti_remote"
+		"confetti_cannon_remote": "fossil_frights:items/misc/confetti_remote",
+		"particle": "#confetti_cannon_remote"
 	},
 	"elements": [
 		{
@@ -12,25 +12,24 @@
 			"from": [5, -0.5, 0],
 			"to": [10, 1, 9],
 			"faces": {
-				"north": {"uv": [1.5, 5, 4, 5.5], "texture": "#0"},
-				"east": {"uv": [0, 4.5, 4.5, 5], "texture": "#0"},
-				"south": {"uv": [5, 1.5, 7.5, 2], "texture": "#0"},
-				"west": {"uv": [4.5, 4.5, 9, 5], "texture": "#0"},
-				"up": {"uv": [2.5, 4.5, 0, 0], "texture": "#0"},
-				"down": {"uv": [5, 0, 2.5, 4.5], "texture": "#0"}
+				"north": {"uv": [1.5, 5, 4, 5.5], "texture": "#confetti_cannon_remote"},
+				"east": {"uv": [0, 4.5, 4.5, 5], "texture": "#confetti_cannon_remote"},
+				"south": {"uv": [5, 1.5, 7.5, 2], "texture": "#confetti_cannon_remote"},
+				"west": {"uv": [4.5, 4.5, 9, 5], "texture": "#confetti_cannon_remote"},
+				"up": {"uv": [2.5, 4.5, 0, 0], "texture": "#confetti_cannon_remote"},
+				"down": {"uv": [5, 0, 2.5, 4.5], "texture": "#confetti_cannon_remote"}
 			}
 		},
 		{
 			"name": "button",
 			"from": [6, 0.5, 2],
 			"to": [9, 1.5, 5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0.5, 0]},
 			"faces": {
-				"north": {"uv": [5, 3, 6.5, 3.5], "texture": "#0"},
-				"east": {"uv": [5, 3.5, 6.5, 4], "texture": "#0"},
-				"south": {"uv": [4, 5, 5.5, 5.5], "texture": "#0"},
-				"west": {"uv": [5, 4, 6.5, 4.5], "texture": "#0"},
-				"up": {"uv": [1.5, 6.5, 0, 5], "texture": "#0"}
+				"north": {"uv": [5, 3, 6.5, 3.5], "texture": "#confetti_cannon_remote"},
+				"east": {"uv": [5, 3.5, 6.5, 4], "texture": "#confetti_cannon_remote"},
+				"south": {"uv": [4, 5, 5.5, 5.5], "texture": "#confetti_cannon_remote"},
+				"west": {"uv": [5, 4, 6.5, 4.5], "texture": "#confetti_cannon_remote"},
+				"up": {"uv": [1.5, 6.5, 0, 5], "texture": "#confetti_cannon_remote"}
 			}
 		},
 		{
@@ -41,12 +40,12 @@
 			"light_emission": 15,
 			"rotation": {"angle": 10, "axis": "x", "origin": [7.5, 0, 0]},
 			"faces": {
-				"north": {"uv": [1.5, 5.5, 2, 6], "texture": "#0"},
-				"east": {"uv": [2, 5.5, 2.5, 6], "texture": "#0"},
-				"south": {"uv": [2.5, 5.5, 3, 6], "texture": "#0"},
-				"west": {"uv": [3, 5.5, 3.5, 6], "texture": "#0"},
-				"up": {"uv": [4, 6, 3.5, 5.5], "texture": "#0"},
-				"down": {"uv": [4.5, 5.5, 4, 6], "texture": "#0"}
+				"north": {"uv": [1.5, 5.5, 2, 6], "texture": "#confetti_cannon_remote"},
+				"east": {"uv": [2, 5.5, 2.5, 6], "texture": "#confetti_cannon_remote"},
+				"south": {"uv": [2.5, 5.5, 3, 6], "texture": "#confetti_cannon_remote"},
+				"west": {"uv": [3, 5.5, 3.5, 6], "texture": "#confetti_cannon_remote"},
+				"up": {"uv": [4, 6, 3.5, 5.5], "texture": "#confetti_cannon_remote"},
+				"down": {"uv": [4.5, 5.5, 4, 6], "texture": "#confetti_cannon_remote"}
 			}
 		},
 		{
@@ -55,8 +54,8 @@
 			"to": [7.5, 1, 0],
 			"rotation": {"angle": 10, "axis": "x", "origin": [7.5, 0, 0]},
 			"faces": {
-				"east": {"uv": [5, 2, 6.5, 2.5], "texture": "#0"},
-				"west": {"uv": [5, 2.5, 6.5, 3], "texture": "#0"}
+				"east": {"uv": [5, 2, 6.5, 2.5], "texture": "#confetti_cannon_remote"},
+				"west": {"uv": [5, 2.5, 6.5, 3], "texture": "#confetti_cannon_remote"}
 			}
 		},
 		{
@@ -67,12 +66,12 @@
 			"light_emission": 15,
 			"rotation": {"angle": 10, "axis": "x", "origin": [7.5, 0, 0]},
 			"faces": {
-				"north": {"uv": [2.5, 6, 3, 6.5], "rotation": 180, "texture": "#0"},
-				"east": {"uv": [3, 6, 3.5, 6.5], "rotation": 180, "texture": "#0"},
-				"south": {"uv": [1.5, 6, 2, 6.5], "rotation": 180, "texture": "#0"},
-				"west": {"uv": [2, 6, 2.5, 6.5], "rotation": 180, "texture": "#0"},
-				"up": {"uv": [4.5, 6, 4, 6.5], "rotation": 180, "texture": "#0"},
-				"down": {"uv": [4, 6.5, 3.5, 6], "rotation": 180, "texture": "#0"}
+				"north": {"uv": [2.5, 6, 3, 6.5], "rotation": 180, "texture": "#confetti_cannon_remote"},
+				"east": {"uv": [3, 6, 3.5, 6.5], "rotation": 180, "texture": "#confetti_cannon_remote"},
+				"south": {"uv": [1.5, 6, 2, 6.5], "rotation": 180, "texture": "#confetti_cannon_remote"},
+				"west": {"uv": [2, 6, 2.5, 6.5], "rotation": 180, "texture": "#confetti_cannon_remote"},
+				"up": {"uv": [4.5, 6, 4, 6.5], "rotation": 180, "texture": "#confetti_cannon_remote"},
+				"down": {"uv": [4, 6.5, 3.5, 6], "rotation": 180, "texture": "#confetti_cannon_remote"}
 			}
 		}
 	],

@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "fossil_frights:items/misc/confetti_cannon",
-		"particle": "fossil_frights:items/misc/confetti_cannon"
+		"confetti_cannon": "fossil_frights:items/misc/confetti_cannon",
+		"particle": "#confetti_cannon"
 	},
 	"elements": [
 		{
@@ -13,40 +13,38 @@
 			"to": [13, 1, 13],
 			"rotation": {"angle": -10, "axis": "y", "origin": [9, 0, 8]},
 			"faces": {
-				"north": {"uv": [0, 6, 2.5, 6.5], "texture": "#0"},
-				"east": {"uv": [2.5, 6, 5, 6.5], "texture": "#0"},
-				"south": {"uv": [5, 6, 7.5, 6.5], "texture": "#0"},
-				"west": {"uv": [6.25, 0, 8.75, 0.5], "texture": "#0"},
-				"up": {"uv": [2.5, 2.5, 0, 0], "texture": "#0"},
-				"down": {"uv": [2.5, 2.5, 0, 5], "texture": "#0", "cullface": "down"}
+				"north": {"uv": [0, 6, 2.5, 6.5], "texture": "#confetti_cannon"},
+				"east": {"uv": [2.5, 6, 5, 6.5], "texture": "#confetti_cannon"},
+				"south": {"uv": [5, 6, 7.5, 6.5], "texture": "#confetti_cannon"},
+				"west": {"uv": [6.25, 0, 8.75, 0.5], "texture": "#confetti_cannon"},
+				"up": {"uv": [2.5, 2.5, 0, 0], "texture": "#confetti_cannon"},
+				"down": {"uv": [2.5, 2.5, 0, 5], "texture": "#confetti_cannon", "cullface": "down"}
 			}
 		},
 		{
 			"name": "brace1",
 			"from": [5, 1, 4],
 			"to": [11, 5, 5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [4, 1, 8]},
 			"faces": {
-				"north": {"uv": [4.75, 5, 6.25, 6], "texture": "#0"},
-				"east": {"uv": [1.75, 6.75, 2, 7.75], "texture": "#0"},
-				"south": {"uv": [4.75, 5, 6.25, 6], "texture": "#0"},
-				"west": {"uv": [2, 6.75, 2.25, 7.75], "texture": "#0"},
-				"up": {"uv": [2.5, 6.75, 1, 6.5], "texture": "#0"},
-				"down": {"uv": [4, 6.5, 2.5, 6.75], "texture": "#0"}
+				"north": {"uv": [4.75, 5, 6.25, 6], "texture": "#confetti_cannon"},
+				"east": {"uv": [1.75, 6.75, 2, 7.75], "texture": "#confetti_cannon"},
+				"south": {"uv": [4.75, 5, 6.25, 6], "texture": "#confetti_cannon"},
+				"west": {"uv": [2, 6.75, 2.25, 7.75], "texture": "#confetti_cannon"},
+				"up": {"uv": [2.5, 6.75, 1, 6.5], "texture": "#confetti_cannon"},
+				"down": {"uv": [4, 6.5, 2.5, 6.75], "texture": "#confetti_cannon"}
 			}
 		},
 		{
 			"name": "brace2",
 			"from": [5, 1, 11],
 			"to": [11, 5, 12],
-			"rotation": {"angle": 0, "axis": "y", "origin": [4, 1, 15]},
 			"faces": {
-				"north": {"uv": [4.75, 5, 6.25, 6], "texture": "#0"},
-				"east": {"uv": [6.75, 2, 7, 3], "texture": "#0"},
-				"south": {"uv": [4.75, 5, 6.25, 6], "texture": "#0"},
-				"west": {"uv": [2.25, 6.75, 2.5, 7.75], "texture": "#0"},
-				"up": {"uv": [5.5, 6.75, 4, 6.5], "texture": "#0"},
-				"down": {"uv": [7, 6.5, 5.5, 6.75], "texture": "#0"}
+				"north": {"uv": [4.75, 5, 6.25, 6], "texture": "#confetti_cannon"},
+				"east": {"uv": [6.75, 2, 7, 3], "texture": "#confetti_cannon"},
+				"south": {"uv": [4.75, 5, 6.25, 6], "texture": "#confetti_cannon"},
+				"west": {"uv": [2.25, 6.75, 2.5, 7.75], "texture": "#confetti_cannon"},
+				"up": {"uv": [5.5, 6.75, 4, 6.5], "texture": "#confetti_cannon"},
+				"down": {"uv": [7, 6.5, 5.5, 6.75], "texture": "#confetti_cannon"}
 			}
 		},
 		{
@@ -55,12 +53,12 @@
 			"to": [15, 7, 11],
 			"rotation": {"angle": 17.5, "axis": "z", "origin": [6, 1, 9]},
 			"faces": {
-				"north": {"uv": [2.5, 3, 4.75, 4.5], "texture": "#0"},
-				"east": {"uv": [4.75, 0, 6.25, 1.5], "texture": "#0"},
-				"south": {"uv": [2.5, 3, 4.75, 4.5], "texture": "#0"},
-				"west": {"uv": [4.75, 1.5, 6.25, 3], "texture": "#0"},
-				"up": {"uv": [4.75, 4.5, 2.5, 3], "texture": "#0"},
-				"down": {"uv": [4.75, 3, 2.5, 4.5], "texture": "#0"}
+				"north": {"uv": [2.5, 3, 4.75, 4.5], "texture": "#confetti_cannon"},
+				"east": {"uv": [4.75, 0, 6.25, 1.5], "texture": "#confetti_cannon"},
+				"south": {"uv": [2.5, 3, 4.75, 4.5], "texture": "#confetti_cannon"},
+				"west": {"uv": [4.75, 1.5, 6.25, 3], "texture": "#confetti_cannon"},
+				"up": {"uv": [4.75, 4.5, 2.5, 3], "texture": "#confetti_cannon"},
+				"down": {"uv": [4.75, 3, 2.5, 4.5], "texture": "#confetti_cannon"}
 			}
 		},
 		{
@@ -69,11 +67,11 @@
 			"to": [17, 7, 11],
 			"rotation": {"angle": 17.5, "axis": "z", "origin": [6, 1, 9]},
 			"faces": {
-				"north": {"uv": [6.25, 0.5, 6.75, 2], "texture": "#0"},
-				"east": {"uv": [6.75, 0.5, 7, 2], "texture": "#0"},
-				"south": {"uv": [6.25, 2, 6.75, 3.5], "texture": "#0"},
-				"up": {"uv": [7.25, 3.75, 6.75, 3.5], "texture": "#0"},
-				"down": {"uv": [7.25, 3.75, 6.75, 4], "texture": "#0"}
+				"north": {"uv": [6.25, 0.5, 6.75, 2], "texture": "#confetti_cannon"},
+				"east": {"uv": [6.75, 0.5, 7, 2], "texture": "#confetti_cannon"},
+				"south": {"uv": [6.25, 2, 6.75, 3.5], "texture": "#confetti_cannon"},
+				"up": {"uv": [7.25, 3.75, 6.75, 3.5], "texture": "#confetti_cannon"},
+				"down": {"uv": [7.25, 3.75, 6.75, 4], "texture": "#confetti_cannon"}
 			}
 		},
 		{
@@ -82,9 +80,9 @@
 			"to": [17, 2, 10],
 			"rotation": {"angle": 17.5, "axis": "z", "origin": [6, 1, 9]},
 			"faces": {
-				"east": {"uv": [2.5, 6.75, 3.5, 7], "texture": "#0"},
-				"up": {"uv": [2, 6, 1.5, 5], "texture": "#0"},
-				"down": {"uv": [2.5, 5, 2, 6], "texture": "#0"}
+				"east": {"uv": [2.5, 6.75, 3.5, 7], "texture": "#confetti_cannon"},
+				"up": {"uv": [2, 6, 1.5, 5], "texture": "#confetti_cannon"},
+				"down": {"uv": [2.5, 5, 2, 6], "texture": "#confetti_cannon"}
 			}
 		},
 		{
@@ -93,9 +91,9 @@
 			"to": [17, 7, 10],
 			"rotation": {"angle": 17.5, "axis": "z", "origin": [6, 1, 9]},
 			"faces": {
-				"east": {"uv": [6.75, 3.25, 7.75, 3.5], "texture": "#0"},
-				"up": {"uv": [6.75, 6, 6.25, 5], "texture": "#0"},
-				"down": {"uv": [1, 6.5, 0.5, 7.5], "texture": "#0"}
+				"east": {"uv": [6.75, 3.25, 7.75, 3.5], "texture": "#confetti_cannon"},
+				"up": {"uv": [6.75, 6, 6.25, 5], "texture": "#confetti_cannon"},
+				"down": {"uv": [1, 6.5, 0.5, 7.5], "texture": "#confetti_cannon"}
 			}
 		},
 		{
@@ -104,11 +102,11 @@
 			"to": [17, 7, 6],
 			"rotation": {"angle": 17.5, "axis": "z", "origin": [6, 1, 4]},
 			"faces": {
-				"north": {"uv": [6.25, 3.5, 6.75, 5], "texture": "#0"},
-				"east": {"uv": [1.25, 6.75, 1.5, 8.25], "texture": "#0"},
-				"south": {"uv": [0, 6.5, 0.5, 8], "texture": "#0"},
-				"up": {"uv": [7.25, 4.25, 6.75, 4], "texture": "#0"},
-				"down": {"uv": [7.25, 4.25, 6.75, 4.5], "texture": "#0"}
+				"north": {"uv": [6.25, 3.5, 6.75, 5], "texture": "#confetti_cannon"},
+				"east": {"uv": [1.25, 6.75, 1.5, 8.25], "texture": "#confetti_cannon"},
+				"south": {"uv": [0, 6.5, 0.5, 8], "texture": "#confetti_cannon"},
+				"up": {"uv": [7.25, 4.25, 6.75, 4], "texture": "#confetti_cannon"},
+				"down": {"uv": [7.25, 4.25, 6.75, 4.5], "texture": "#confetti_cannon"}
 			}
 		}
 	],

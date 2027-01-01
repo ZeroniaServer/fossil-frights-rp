@@ -3,22 +3,21 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fossil_frights:items/heists/loot/burger",
-		"particle": "fossil_frights:items/heists/loot/burger"
+		"burger": "fossil_frights:items/heists/loot/burger",
+		"particle": "#burger"
 	},
 	"elements": [
 		{
 			"name": "bottom",
 			"from": [5, 0, 5],
 			"to": [11, 1, 11],
-			"rotation": {"angle": 0, "axis": "y", "origin": [6, 0, 5]},
 			"faces": {
-				"north": {"uv": [9.5, 2, 12.5, 2.5], "texture": "#0"},
-				"east": {"uv": [9.5, 2.5, 12.5, 3], "texture": "#0"},
-				"south": {"uv": [9.5, 3, 12.5, 3.5], "texture": "#0"},
-				"west": {"uv": [9.5, 3.5, 12.5, 4], "texture": "#0"},
-				"up": {"uv": [6.5, 3, 3.5, 0], "texture": "#0"},
-				"down": {"uv": [6.5, 3, 3.5, 6], "texture": "#0"}
+				"north": {"uv": [9.5, 2, 12.5, 2.5], "texture": "#burger"},
+				"east": {"uv": [9.5, 2.5, 12.5, 3], "texture": "#burger"},
+				"south": {"uv": [9.5, 3, 12.5, 3.5], "texture": "#burger"},
+				"west": {"uv": [9.5, 3.5, 12.5, 4], "texture": "#burger"},
+				"up": {"uv": [6.5, 3, 3.5, 0], "texture": "#burger"},
+				"down": {"uv": [6.5, 3, 3.5, 6], "texture": "#burger"}
 			}
 		},
 		{
@@ -27,12 +26,12 @@
 			"to": [10.1, 2.3, 12.2],
 			"rotation": {"angle": 22.5, "axis": "y", "origin": [4.9, 1, 6]},
 			"faces": {
-				"north": {"uv": [12.5, 4.25, 15.5, 5], "texture": "#0"},
-				"east": {"uv": [9.5, 4.25, 12.5, 5], "texture": "#0"},
-				"south": {"uv": [12.5, 5.3, 15.5, 6], "texture": "#0"},
-				"west": {"uv": [9.5, 5.3, 12.5, 6], "texture": "#0"},
-				"up": {"uv": [6.5, 9, 3.5, 6], "texture": "#0"},
-				"down": {"uv": [9.5, 0, 6.5, 3], "texture": "#0"}
+				"north": {"uv": [12.5, 4.25, 15.5, 5], "texture": "#burger"},
+				"east": {"uv": [9.5, 4.25, 12.5, 5], "texture": "#burger"},
+				"south": {"uv": [12.5, 5.3, 15.5, 6], "texture": "#burger"},
+				"west": {"uv": [9.5, 5.3, 12.5, 6], "texture": "#burger"},
+				"up": {"uv": [6.5, 9, 3.5, 6], "texture": "#burger"},
+				"down": {"uv": [9.5, 0, 6.5, 3], "texture": "#burger"}
 			}
 		},
 		{
@@ -41,8 +40,8 @@
 			"to": [13.6, 2.32, 10.4],
 			"rotation": {"angle": -32.5, "axis": "y", "origin": [7.6, 1, 4.4]},
 			"faces": {
-				"up": {"uv": [3.5, 3.5, 0, 0], "texture": "#0"},
-				"down": {"uv": [3.5, 3.5, 0, 7], "texture": "#0"}
+				"up": {"uv": [3.5, 3.5, 0, 0], "texture": "#burger"},
+				"down": {"uv": [3.5, 3.5, 0, 7], "texture": "#burger"}
 			}
 		},
 		{
@@ -51,26 +50,25 @@
 			"to": [10.4, 3, 11.7],
 			"rotation": {"angle": 12.5, "axis": "y", "origin": [5.4, 2, 5.7]},
 			"faces": {
-				"north": {"uv": [9.5, 6, 12.5, 6.5], "texture": "#0"},
-				"east": {"uv": [9.5, 6.5, 12.5, 7], "texture": "#0"},
-				"south": {"uv": [9.5, 7, 12.5, 7.5], "texture": "#0"},
-				"west": {"uv": [9.5, 7.5, 12.5, 8], "texture": "#0"},
-				"up": {"uv": [9.5, 6, 6.5, 3], "texture": "#0"},
-				"down": {"uv": [9.5, 6, 6.5, 9], "texture": "#0"}
+				"north": {"uv": [9.5, 6, 12.5, 6.5], "texture": "#burger"},
+				"east": {"uv": [9.5, 6.5, 12.5, 7], "texture": "#burger"},
+				"south": {"uv": [9.5, 7, 12.5, 7.5], "texture": "#burger"},
+				"west": {"uv": [9.5, 7.5, 12.5, 8], "texture": "#burger"},
+				"up": {"uv": [9.5, 6, 6.5, 3], "texture": "#burger"},
+				"down": {"uv": [9.5, 6, 6.5, 9], "texture": "#burger"}
 			}
 		},
 		{
 			"name": "top",
 			"from": [5, 3, 5],
 			"to": [11, 5, 11],
-			"rotation": {"angle": 0, "axis": "y", "origin": [6, 3, 5]},
 			"faces": {
-				"north": {"uv": [6, 9, 9, 10], "texture": "#0"},
-				"east": {"uv": [9, 9, 12, 10], "texture": "#0"},
-				"south": {"uv": [9.5, 0, 12.5, 1], "texture": "#0"},
-				"west": {"uv": [9.5, 1, 12.5, 2], "texture": "#0"},
-				"up": {"uv": [3, 10, 0, 7], "texture": "#0"},
-				"down": {"uv": [6, 9, 3, 12], "texture": "#0"}
+				"north": {"uv": [6, 9, 9, 10], "texture": "#burger"},
+				"east": {"uv": [9, 9, 12, 10], "texture": "#burger"},
+				"south": {"uv": [9.5, 0, 12.5, 1], "texture": "#burger"},
+				"west": {"uv": [9.5, 1, 12.5, 2], "texture": "#burger"},
+				"up": {"uv": [3, 10, 0, 7], "texture": "#burger"},
+				"down": {"uv": [6, 9, 3, 12], "texture": "#burger"}
 			}
 		}
 	],
